@@ -1,0 +1,1001 @@
+id_pedido,almacen,tipo_producto,peso_kg,distancia_km,medio_transporte,prioridad,numero_productos,descuento_pct,costo_envio_mxn,dia_semana,temporada_alta,entrega_retrasada
+PED-0001,Norte,Hogar,7.37,5,Terrestre,Alta,5,2,12.29,Jueves,Sí,0
+PED-0002,Centro,Deportes,17.53,698.9,Terrestre,Baja,5,9,579.42,Jueves,No,0
+PED-0003,Occidente,Electrónica,2.86,250.5,Aéreo,Urgente,2,27,268.04,Jueves,No,0
+PED-0004,Centro,Electrónica,9.1,305.4,Aéreo,Alta,10,33,159.85,Martes,Sí,0
+PED-0005,Centro,Hogar,8.39,329.9,Aéreo,Baja,2,44,268.3,Sábado,No,0
+PED-0006,Occidente,Hogar,0.1,575.3,Aéreo,Media,10,28,323.51,Jueves,No,0
+PED-0007,Sureste,Hogar,5.71,702.7,Mensajería local,Baja,10,44,296.37,Martes,No,0
+PED-0008,Sureste,Hogar,0.1,878.2,Terrestre,Alta,2,0,449.33,Viernes,No,0
+PED-0009,Centro,Belleza,10.69,413.5,Mensajería local,Alta,3,32,255.39,Domingo,No,0
+PED-0010,Norte,Hogar,2.29,745.7,Terrestre,Alta,7,2,406.44,Domingo,No,1
+PED-0011,Norte,Belleza,5.53,1001.2,Terrestre,Urgente,2,42,545.38,Sábado,No,0
+PED-0012,Sureste,Hogar,0.1,893,Terrestre,Alta,8,2,543.19,Sábado,No,1
+PED-0013,Norte,Ropa,3.29,5,Aéreo,Urgente,7,28,172.57,Lunes,No,0
+PED-0014,Centro,Belleza,9.24,880.4,Mensajería local,Urgente,6,38,500.65,Jueves,Sí,0
+PED-0015,Sureste,Electrónica,0.1,636.2,Aéreo,Baja,3,22,498.76,Viernes,No,0
+PED-0016,Centro,electronica,5.13,331.2,Aéreo,Alta,10,23,138.23,Lunes,No,0
+PED-0017,Centro,Electrónica,7.32,534.9,Terrestre,Urgente,2,7,347.87,Sábado,Sí,0
+PED-0018,Occidente,Deportes,0.1,1132.2,Terrestre,Baja,9,39,443.68,Viernes,No,0
+PED-0019,Centro,Belleza,5.55,723.6,Terrestre,Media,4,40,417.6,Viernes,Sí,1
+PED-0020,Centro,Belleza,0.1,608.9,Mensajería local,Alta,6,12,194.85,Domingo,Sí,1
+PED-0021,Sureste,Electrónica,0.1,255.8,Mensajería local,Urgente,8,44,199.62,Martes,Sí,1
+PED-0022,Occidente,Ropa,3.96,1437.9,Aéreo,Baja,5,11,703.73,Lunes,Sí,0
+PED-0023,Norte,Deportes,15.18,648.9,Terrestre,Baja,1,27,268.33,Viernes,No,0
+PED-0024,Sureste,Electrónica,5.85,709.2,Terrestre,Media,3,39,361.84,Viernes,Sí,0
+PED-0025,Norte,Deportes,4.33,881.7,Terrestre,Alta,2,3,413.74,Jueves,No,0
+PED-0026,Norte,Ropa,0.28,392.2,Mensajería local,Alta,7,38,208.38,Miércoles,Sí,0
+PED-0027,Occidente,Electrónica,4.85,1047.8,Mensajería local,Baja,9,8,500.94,Martes,No,0
+PED-0028,Centro,Ropa,8.19,793.9,Mensajería local,Alta,8,42,524.08,Jueves,No,0
+PED-0029,Occidente,Hogar,12.05,651.5,Aéreo,Baja,6,3,417.3,Sábado,Sí,0
+PED-0030,Occidente,Belleza,9.98,496.7,Mensajería local,Media,7,2,372.49,Martes,No,0
+PED-0031,Sureste,Belleza,1.1,674.7,Aéreo,Urgente,1,4,352.91,Martes,No,0
+PED-0032,Sureste,Ropa,2.52,544.4,Terrestre,Media,7,35,407.59,Miércoles,Sí,0
+PED-0033,Centro,Electrónica,0.1,5,Aéreo,Urgente,5,27,164.05,Lunes,No,0
+PED-0034,Occidente,Ropa,10.17,835.6,Terrestre,Media,3,30,555.74,Sábado,No,0
+PED-0035,Norte,Ropa,5.82,849.2,Terrestre,Baja,1,35,379.54,Viernes,No,0
+PED-0036,Norte,Deportes,12.78,1353.2,Mensajería local,Baja,7,0,665.94,Jueves,Sí,0
+PED-0037,Centro,Hogar,0.1,697.3,Terrestre,Media,9,30,350.79,Miércoles,No,0
+PED-0038,Sureste,Ropa,0.1,913.9,Aéreo,Urgente,6,32,437.12,Viernes,No,0
+PED-0039,Norte,Deportes,13.23,558.8,Terrestre,Baja,5,40,385.89,Domingo,Sí,0
+PED-0040,Sureste,Deportes,9.09,5,Mensajería local,Urgente,7,45,301.93,Jueves,Sí,0
+PED-0041,Occidente,Belleza,8.24,455.6,Terrestre,Urgente,7,14,291.79,Martes,No,0
+PED-0042,Sureste,Electrónica,0.83,733.7,Mensajería local,Baja,9,42,471.2,Viernes,No,0
+PED-0043,Norte,Deportes,0.1,624.6,Aéreo,Baja,8,5,328.02,Miércoles,No,0
+PED-0044,Norte,Deportes,9.53,522.3,Aéreo,Urgente,9,14,377.88,Viernes,Sí,0
+PED-0045,Centro,Deportes,4.39,1399.4,Terrestre,Media,10,42,778.08,Domingo,No,0
+PED-0046,Centro,Electrónica,4.99,519,Mensajería local,Urgente,4,38,328.78,Jueves,Sí,0
+PED-0047,Sureste,Hogar,16.59,434.1,Mensajería local,Media,8,25,399.48,Martes,No,0
+PED-0048,Sureste,Electrónica,6.8,1022.9,Mensajería local,Alta,5,13,693.89,Jueves,No,0
+PED-0049,Norte,Ropa,5.48,565.1,Aéreo,Urgente,8,6,283.96,Domingo,No,0
+PED-0050,Sureste,Electrónica,18.72,430.3,Terrestre,Urgente,6,10,432.4,Martes,No,0
+PED-0051,Sureste,Deportes,2.39,288.3,Terrestre,Baja,7,21,259.01,Sábado,No,0
+PED-0052,Sureste,Ropa,0.1,824,Aéreo,Media,10,30,467.05,Viernes,No,0
+PED-0053,Occidente,Electrónica,12.52,48.8,Terrestre,Urgente,6,14,204.22,Lunes,Sí,0
+PED-0054,Occidente,Hogar,0.65,587.6,Mensajería local,Alta,5,18,302.32,Miércoles,No,0
+PED-0055,Norte,Ropa,4.79,59.2,Aéreo,Urgente,5,42,124.9,Miércoles,No,0
+PED-0056,Norte,Deportes,8.55,861.1,Terrestre,Urgente,7,9,494.49,Viernes,Sí,1
+PED-0057,Norte,Belleza,7.34,253.8,Terrestre,Alta,6,20,312.15,Sábado,No,0
+PED-0058,Norte,Ropa,4.22,1031.7,Aéreo,Urgente,9,34,610.11,Lunes,No,0
+PED-0059,Occidente,Deportes,6.14,670,Aéreo,Alta,7,36,451.67,Martes,Sí,0
+PED-0060,Norte,Hogar,0.18,492.8,Aéreo,Baja,10,21,314.97,Domingo,Sí,0
+PED-0061,Norte,Electrónica,12.66,498.9,Aéreo,Baja,2,36,279.1,Domingo,Sí,0
+PED-0062,Occidente,Electrónica,,1051.9,Aéreo,Alta,9,8,385.73,Martes,No,0
+PED-0063,Centro,Belleza,2.29,187.6,Aéreo,Alta,5,10,236.16,Miércoles,No,0
+PED-0064,Sureste,Belleza,8.03,1026.8,Terrestre,Baja,7,27,570.38,Lunes,Sí,0
+PED-0065,Norte,Belleza,7.08,603.5,Mensajería local,Alta,7,0,398.31,Sábado,Sí,0
+PED-0066,Centro,Hogar,17.11,1230.2,Terrestre,Alta,8,36,658.2,Miércoles,No,1
+PED-0067,Centro,Belleza,14.94,273.1,Aéreo,Media,2,44,299.49,Domingo,No,0
+PED-0068,Occidente,Deportes,,5,Mensajería local,Alta,7,10,57.71,Viernes,Sí,0
+PED-0069,Centro,Deportes,0.77,864.7,Aéreo,Urgente,5,36,430.18,Jueves,No,0
+PED-0070,Centro,Ropa,2.12,1622.2,Aéreo,Urgente,9,18,806.49,Miércoles,No,0
+PED-0071,Occidente,Belleza,1.62,929.1,Mensajería local,Alta,1,45,483.64,Viernes,Sí,0
+PED-0072,Norte,Hogar,12.76,660.6,Mensajería local,Baja,8,15,488.89,Lunes,Sí,0
+PED-0073,Sureste,Deportes,0.1,221.3,Mensajería local,Alta,2,7,222.41,Domingo,Sí,0
+PED-0074,Occidente,Belleza,250,236.8,Terrestre,Media,1,14,303.4,Martes,Sí,0
+PED-0075,Norte,Electrónica,0.1,969,Mensajería local,Baja,2,36,618.06,Viernes,Sí,0
+PED-0076,Sureste,Hogar,5.72,1541.4,Mensajería local,Alta,5,10,831.6,Domingo,Sí,0
+PED-0077,Occidente,Belleza,2.39,1599.4,Aéreo,Alta,7,13,883.39,Lunes,No,0
+PED-0078,Centro,Belleza,9.9,1260.5,Aéreo,Media,6,7,583.91,Sábado,Sí,1
+PED-0079,Norte,Hogar,6.08,764.8,Aéreo,Alta,7,10,524.49,Domingo,Sí,0
+PED-0080,Sureste,Electrónica,4.8,799.7,Mensajería local,Urgente,9,31,451.76,Viernes,No,0
+PED-0081,Sureste,Belleza,0.81,377.4,Mensajería local,Urgente,8,37,322.19,Viernes,No,0
+PED-0082,Sureste,Electrónica ,4.26,853.3,Terrestre,Media,10,27,535.78,Miércoles,No,1
+PED-0083,Centro,Deportes,4.09,1108.2,Aéreo,Urgente,10,6,500.05,Martes,No,0
+PED-0084,Occidente,Belleza,8.53,376.1,Terrestre,Media,10,30,306.39,Lunes,Sí,0
+PED-0085,Sureste,Electrónica,2.09,144,Aéreo,Alta,9,45,261.31,Viernes,Sí,0
+PED-0086,Centro,electronica,10.98,1053.1,Aéreo,Baja,3,36,567.89,Martes,No,0
+PED-0087,Norte,Hogar,17.26,740.4,Mensajería local,Media,10,35,494.25,Martes,No,0
+PED-0088,Sureste,Ropa,8.74,675.9,Terrestre,Baja,4,8,560.58,Miércoles,Sí,0
+PED-0089,Occidente,Hogar,15.4,731.1,Mensajería local,Alta,8,45,471.23,Miércoles,No,0
+PED-0090,Centro,Deportes,0.1,1201.6,Mensajería local,Alta,7,14,616.36,Miércoles,No,0
+PED-0091,Sureste,Hogar,10.84,329.8,Mensajería local,Media,2,39,416.64,Jueves,No,0
+PED-0092,Sureste,Hogar,7.18,5,Mensajería local,Urgente,1,17,219.7,Martes,No,0
+PED-0093,Centro,Deportes,7.75,66.2,Mensajería local,Urgente,8,3,174.59,Lunes,No,0
+PED-0094,Norte,Hogar,1.02,590,Aéreo,Media,5,7,313.43,Viernes,No,0
+PED-0095,Occidente,Deportes,3.26,44.9,Mensajería local,Urgente,4,9,162.47,Viernes,No,0
+PED-0096,Sureste,Belleza,0.1,5,Aéreo,Media,8,8,144.63,Martes,Sí,0
+PED-0097,Occidente,Belleza,1.53,355.8,Aéreo,Alta,1,35,264.2,Miércoles,Sí,1
+PED-0098,Occidente,Ropa,0.1,557.4,Aéreo,Urgente,8,32,299.2,Domingo,Sí,0
+PED-0099,Centro,Electrónica,11.72,933.5,Aéreo,Urgente,2,2,520.21,Martes,Sí,0
+PED-0100,Occidente,Ropa,0.1,1114.2,Terrestre,Media,1,30,527.9,Lunes,No,0
+PED-0101,Norte,Hogar,6.66,919.9,Mensajería local,Baja,6,15,602.29,Jueves,No,0
+PED-0102,Centro,Hogar,0.93,1070.4,Mensajería local,Urgente,10,4,529.13,Miércoles,No,0
+PED-0103,Occidente,Deportes,0.1,408.5,Terrestre,Urgente,7,40,177.69,Jueves,Sí,0
+PED-0104,Occidente,Ropa,0.1,620.6,Terrestre,Alta,1,38,305.18,Miércoles,No,0
+PED-0105,Sureste,Hogar,2.13,298.6,Mensajería local,Urgente,6,26,101.25,Sábado,No,0
+PED-0106,Occidente,Hogar,0.1,529,Mensajería local,Alta,9,9,474.66,Domingo,Sí,0
+PED-0107,Centro,Hogar,3.21,638.5,Aéreo,Media,3,38,437.13,Domingo,No,0
+PED-0108,Norte,Hogar,2.02,1128.1,Mensajería local,Media,4,37,,Sábado,No,0
+PED-0109,Norte,Belleza,10.19,316.8,Mensajería local,Urgente,10,44,190.59,Miércoles,Sí,0
+PED-0110,Centro,Belleza,7.98,398.9,Terrestre,Urgente,2,1,293.29,Domingo,No,0
+PED-0111,Centro,Deportes,11.35,771.2,Aéreo,Baja,4,2,405.66,Viernes,No,0
+PED-0112,Norte,Belleza,15.88,767,Mensajería local,Baja,3,26,451.94,Miércoles,Sí,0
+PED-0113,Norte,Electrónica,8.61,315.4,Aéreo,Alta,4,42,243.37,Lunes,Sí,0
+PED-0114,Centro,Belleza,7.42,71.3,Aéreo,Urgente,9,16,388.33,Viernes,No,0
+PED-0115,Sureste,Belleza,8.47,978.6,Terrestre,Media,9,11,438.62,Jueves,No,1
+PED-0116,Sureste,Deportes,0.1,290.7,Mensajería local,Media,8,13,251.79,Martes,No,0
+PED-0117,Centro,Hogar,2.09,5,Terrestre,Media,2,1,248.31,Domingo,No,0
+PED-0118,Occidente,ROPA,5.55,477.5,Mensajería local,Baja,4,6,426.9,Domingo,Sí,0
+PED-0119,Norte,Deportes,3.73,553.6,Mensajería local,Baja,2,29,238.64,Lunes,Sí,0
+PED-0120,Centro,Ropa,11.05,109.7,Aéreo,Media,2,11,223.79,Domingo,Sí,0
+PED-0121,Centro,Deportes,0.1,47,Aéreo,Media,4,10,220.92,Domingo,Sí,0
+PED-0122,Centro,Ropa,0.1,162.7,Aéreo,Media,5,8,249.25,Domingo,Sí,0
+PED-0123,Occidente,Belleza,0.75,446,Aéreo,Urgente,3,32,407.35,Viernes,No,0
+PED-0124,Sureste,Hogar,14.66,173.2,Terrestre,Alta,10,8,104.15,Jueves,No,1
+PED-0125,Centro,Deportes,4.64,873.8,Aéreo,Baja,10,14,470.71,Viernes,Sí,0
+PED-0126,Norte,Belleza,3.24,1236.5,Terrestre,Baja,9,32,717.58,Martes,No,0
+PED-0127,Sureste,Electrónica,10.33,595.9,Terrestre,Baja,5,6,582.52,Miércoles,Sí,0
+PED-0128,Occidente,Belleza,2.64,299.6,Terrestre,Media,9,29,334.77,Jueves,No,0
+PED-0129,Norte,Deportes,20.84,543.9,Mensajería local,Alta,1,45,365.63,Domingo,No,1
+PED-0130,Occidente,Deportes,3.8,388.6,Mensajería local,Urgente,6,43,288.25,Jueves,No,0
+PED-0131,Norte,Deportes,11.16,383,Aéreo,Media,6,28,336.7,Martes,No,0
+PED-0132,Sureste,electronica,3.12,134.6,Mensajería local,Urgente,1,15,223.92,Miércoles,No,0
+PED-0133,Norte,Electrónica,13.65,1412.8,Mensajería local,Urgente,1,25,863.14,Miércoles,No,0
+PED-0134,Sureste,Ropa,10.64,639.7,Mensajería local,Urgente,5,15,385.2,Lunes,No,0
+PED-0135,Occidente,Ropa,0.1,5,Terrestre,Media,6,34,79.07,Viernes,Sí,1
+PED-0136,Occidente,Hogar,0.18,163.3,Mensajería local,Baja,4,11,138.66,Martes,Sí,0
+PED-0137,Occidente,Hogar,7.76,700.8,Terrestre,Baja,9,44,369.67,Lunes,Sí,0
+PED-0138,Norte,Electrónica,19.95,1080.7,Terrestre,Alta,3,19,658.3,Viernes,No,1
+PED-0139,Sureste,Hogar,0.1,365.2,Mensajería local,Urgente,5,7,264.87,Miércoles,No,0
+PED-0140,Occidente,Deportes,11.85,122.3,Aéreo,Media,1,14,,Viernes,Sí,0
+PED-0141,Occidente,Ropa,3.51,1087.9,Mensajería local,Alta,2,45,511.26,Martes,No,0
+PED-0142,Occidente,Electrónica,11.37,547.6,Terrestre,Alta,10,27,404.04,Sábado,No,0
+PED-0143,Occidente,Ropa,12.04,1251.7,Terrestre,Urgente,7,32,533.86,Miércoles,No,0
+PED-0144,Sureste,Hogar,9.06,361.1,Terrestre,Baja,4,3,315.47,Sábado,Sí,0
+PED-0145,Occidente,Belleza,9.24,452.9,Aéreo,Urgente,2,40,,Jueves,Sí,0
+PED-0146,Sureste,Belleza,2.01,215.8,Aéreo,Alta,6,27,,Miércoles,Sí,0
+PED-0147,Norte,Electrónica,0.49,1311.7,Mensajería local,Media,6,2,654.43,Jueves,No,0
+PED-0148,Centro,Hogar,9.99,645.9,Aéreo,Baja,1,37,372.64,Miércoles,No,0
+PED-0149,Sureste,Ropa,2.47,820.5,Terrestre,Urgente,8,33,417.16,Viernes,No,0
+PED-0150,Norte,Belleza,0.1,1338.2,Terrestre,Media,1,40,719.53,Sábado,Sí,0
+PED-0151,Occidente,Deportes,0.1,5,Terrestre,Media,10,12,55.64,Domingo,No,0
+PED-0152,Occidente,Ropa,10.78,1014.1,Aéreo,Urgente,5,7,471.38,Miércoles,No,0
+PED-0153,Norte,Deportes,0.12,524.5,Mensajería local,Baja,5,34,348.41,Sábado,No,0
+PED-0154,Sureste,Hogar,0.1,5,Aéreo,Media,4,29,106.18,Lunes,Sí,0
+PED-0155,Norte,Electrónica,2.93,788.6,Aéreo,Baja,6,29,326.32,Domingo,No,0
+PED-0156,Norte,Deportes,0.1,5,Terrestre,Media,7,37,120.42,Miércoles,No,0
+PED-0157,Norte,Deportes,,5,Terrestre,Media,3,5,204.39,Martes,No,0
+PED-0158,Norte,Deportes,15.77,726,Aéreo,Baja,4,36,514.92,Domingo,Sí,1
+PED-0159,Norte,Electrónica,14.98,352.5,Mensajería local,Media,3,3,254.11,Domingo,No,0
+PED-0160,Norte,Ropa,7.95,377,Mensajería local,Media,8,17,367.55,Viernes,No,0
+PED-0161,Occidente,Deportes,15.32,559.8,Aéreo,Urgente,9,18,381.76,Jueves,No,0
+PED-0162,Sureste,Ropa,6.14,28.4,Aéreo,Alta,4,4,,Sábado,Sí,0
+PED-0163,Sureste,Electrónica,9.34,617,Terrestre,Alta,3,0,461.68,Domingo,Sí,0
+PED-0164,Sureste,Belleza,4.73,183.7,Mensajería local,Alta,4,16,235.58,Domingo,No,0
+PED-0165,Occidente,Hogar,0.1,722.3,Mensajería local,Alta,9,23,272.99,Martes,Sí,0
+PED-0166,Norte,Belleza,6.08,158.1,Mensajería local,Urgente,7,19,166.09,Martes,No,0
+PED-0167,Occidente,Belleza,0.25,660.9,Terrestre,Media,7,41,345.15,Sábado,Sí,1
+PED-0168,Occidente,Deportes,9.41,630.5,Aéreo,Baja,9,42,528.38,Miércoles,No,0
+PED-0169,Occidente,Hogar,12.58,36,Mensajería local,Alta,2,11,174.16,Sábado,No,0
+PED-0170,Norte,Belleza,11.18,1593.4,Aéreo,Baja,10,38,776.2,Martes,Sí,1
+PED-0171,Centro,Electrónica,2.18,5,Terrestre,Alta,8,17,304.06,Domingo,Sí,0
+PED-0172,Occidente,Hogar,0.1,117.7,Mensajería local,Media,9,6,126.22,Viernes,No,0
+PED-0173,Norte,Ropa,0.1,5,Aéreo,Alta,1,15,62.46,Miércoles,No,0
+PED-0174,Sureste,Hogar,17.8,32.1,Terrestre,Urgente,3,1,232.4,Martes,No,0
+PED-0175,Centro,Belleza,14.62,590.3,Terrestre,Baja,1,33,454.81,Domingo,Sí,0
+PED-0176,Occidente,Electrónica ,0.1,1299.7,Terrestre,Alta,1,40,611.5,Martes,Sí,1
+PED-0177,Norte,Electrónica,7.77,5,Mensajería local,Urgente,3,24,22.01,Martes,No,0
+PED-0178,Sureste,Deportes,0.46,554.5,Aéreo,Baja,7,26,136.81,Viernes,No,0
+PED-0179,Occidente,Electrónica,0.46,898.3,Terrestre,Alta,3,25,459.37,Jueves,No,0
+PED-0180,Occidente,Deportes,3.78,15,Aéreo,Baja,1,36,180.54,Jueves,No,0
+PED-0181,Sureste,Deportes,7.42,237.7,Aéreo,Media,2,15,193.13,Lunes,No,0
+PED-0182,Norte,Deportes,2.2,571.9,Mensajería local,Baja,6,8,425.13,Lunes,No,0
+PED-0183,Sureste,Hogar,7.22,344.2,Aéreo,Media,9,12,312.33,Sábado,No,0
+PED-0184,Occidente,Ropa,1.75,659.8,Mensajería local,Urgente,8,41,549.43,Sábado,Sí,0
+PED-0185,Occidente,Hogar,17.74,893,Mensajería local,Baja,1,12,545.14,Sábado,Sí,1
+PED-0186,Sureste,Ropa,10.54,235.2,Mensajería local,Alta,7,20,207,Domingo,No,1
+PED-0187,Occidente,Belleza,7.92,1125.2,Mensajería local,Baja,4,38,677.24,Martes,Sí,1
+PED-0188,Sureste,Deportes,14.67,831.9,Aéreo,Media,7,20,542.19,Jueves,No,0
+PED-0189,Occidente,Hogar,3.47,560.7,Mensajería local,Baja,8,8,270.24,Viernes,Sí,0
+PED-0190,Sureste,Deportes,1.94,663.4,Mensajería local,Urgente,1,10,329.04,Lunes,No,0
+PED-0191,Sureste,Ropa,1.38,232.2,Terrestre,Urgente,8,7,253.17,Lunes,No,0
+PED-0192,Centro,Ropa,10.9,5,Terrestre,Media,1,16,186.41,Sábado,No,0
+PED-0193,Norte,Hogar,7.46,164.8,Terrestre,Baja,10,42,384.4,Viernes,Sí,0
+PED-0194,Sureste,Ropa,6.3,5,Mensajería local,Media,1,24,213.8,Miércoles,Sí,0
+PED-0195,Centro,Hogar,11.65,680.6,Aéreo,Baja,10,3,542.83,Miércoles,Sí,0
+PED-0196,Norte,Belleza,3.81,5,Mensajería local,Alta,8,36,220.63,Viernes,Sí,0
+PED-0197,Norte,Deportes,13.2,88.6,Terrestre,Alta,1,17,175.58,Sábado,No,0
+PED-0198,Centro,Electrónica,12.5,463,Aéreo,Alta,6,13,300.09,Miércoles,No,0
+PED-0199,Sureste,Electrónica,6.25,1012.8,Mensajería local,Alta,5,12,537.96,Lunes,No,1
+PED-0200,Norte,Belleza,5.05,664.2,Terrestre,Media,9,7,375.9,Viernes,Sí,0
+PED-0201,Sureste,Electrónica,0.1,584.3,Mensajería local,Baja,3,43,401.25,Domingo,No,0
+PED-0202,Centro,Ropa,3.98,1466.3,Mensajería local,Urgente,9,43,680.37,Jueves,Sí,1
+PED-0203,Norte,Deportes,17.62,520.9,Mensajería local,Alta,6,28,353.63,Domingo,No,1
+PED-0204,Norte,Hogar,5.76,791.1,Aéreo,Urgente,10,40,453.47,Martes,No,0
+PED-0205,Occidente,Hogar,0.45,858.1,Aéreo,Media,4,11,387.38,Lunes,Sí,0
+PED-0206,Norte,Electrónica,7.62,-30,Mensajería local,Baja,4,37,634.13,Sábado,Sí,0
+PED-0207,Centro,Belleza,1.92,819.4,Mensajería local,Alta,6,40,424.43,Martes,Sí,0
+PED-0208,Centro,Hogar,4.5,419.8,Mensajería local,Media,4,35,171.66,Miércoles,Sí,0
+PED-0209,Centro,Deportes,0.1,1031.9,Aéreo,Media,10,13,,Lunes,Sí,0
+PED-0210,Occidente,Electrónica,22.61,1123.7,Aéreo,Baja,8,10,665.29,Lunes,No,0
+PED-0211,Centro,Deportes,8.66,996.7,Terrestre,Urgente,4,31,606.21,Sábado,Sí,0
+PED-0212,Occidente,Belleza,4.32,497.5,Mensajería local,Alta,6,27,368.75,Miércoles,No,0
+PED-0213,Occidente,Electrónica,6.61,693.3,Aéreo,Urgente,6,31,481.62,Domingo,Sí,0
+PED-0214,Norte,Belleza,9.44,687.9,Aéreo,Alta,7,31,271.64,Lunes,No,0
+PED-0215,Sureste,Ropa,16.35,704.8,Mensajería local,Baja,9,31,525.27,Viernes,No,0
+PED-0216,Norte,Belleza,11.14,965.3,Aéreo,Alta,5,3,574.21,Martes,No,0
+PED-0217,Occidente,Belleza,0.1,31.1,Terrestre,Alta,10,18,130.68,Domingo,Sí,0
+PED-0218,Sureste,Belleza,3.75,889.2,Aéreo,Alta,6,23,448.46,Viernes,No,0
+PED-0219,Occidente,Deportes,1.2,328.1,Terrestre,Urgente,9,12,259.34,Jueves,No,0
+PED-0220,Norte,Hogar,8.61,581.3,Mensajería local,Alta,6,42,518.67,Miércoles,No,0
+PED-0221,Occidente,Belleza,15.11,247.4,Terrestre,Urgente,8,37,370.33,Domingo,No,0
+PED-0222,Sureste,Belleza,0.1,770.3,Terrestre,Urgente,2,28,493.93,Jueves,Sí,1
+PED-0223,Sureste,Deportes,5.42,123.1,Terrestre,Baja,1,18,286.24,Viernes,Sí,0
+PED-0224,Sureste,Deportes,5.63,128.7,Mensajería local,Baja,3,32,231.34,Domingo,Sí,0
+PED-0225,Sureste,Ropa,14.6,5,Terrestre,Urgente,1,40,134.13,Domingo,No,0
+PED-0226,Sureste,Belleza,0.1,812.7,Mensajería local,Alta,2,42,501.93,Lunes,Sí,0
+PED-0227,Occidente,Hogar,12.14,1088.5,Aéreo,Baja,4,39,610.79,Jueves,No,0
+PED-0228,Centro,Belleza,14.07,910.1,Mensajería local,Media,6,14,505.62,Viernes,No,0
+PED-0229,Norte,Ropa,0.1,891.5,Terrestre,Baja,6,41,574.17,Viernes,No,0
+PED-0230,Occidente,Deportes,14.97,5,Mensajería local,Media,7,23,153.19,Viernes,No,0
+PED-0231,Norte,Ropa,10.39,1271.3,Terrestre,Media,3,34,596.11,Sábado,Sí,1
+PED-0232,Centro,Deportes,0.1,323.3,Aéreo,Alta,8,20,225.03,Sábado,No,0
+PED-0233,Occidente,Hogar,0.1,144.1,Terrestre,Alta,5,16,291.32,Sábado,Sí,0
+PED-0234,Centro,Electrónica,11.9,5,Mensajería local,Baja,3,38,150.83,Jueves,No,0
+PED-0235,Sureste,Electrónica,2.28,417.3,Mensajería local,Alta,9,14,450.36,Miércoles,Sí,1
+PED-0236,Occidente,Hogar,6.33,452.2,Terrestre,Media,2,39,531.53,Lunes,No,0
+PED-0237,Occidente,Hogar,0.63,5,Terrestre,Baja,3,7,51.31,Martes,No,0
+PED-0238,Centro,Deportes,5.57,1119.9,Aéreo,Urgente,5,26,505.91,Sábado,Sí,0
+PED-0239,Norte,Electrónica,8.36,666.3,Aéreo,Baja,5,8,443.47,Miércoles,No,0
+PED-0240,Centro,Belleza,2.92,1076,Terrestre,Baja,4,17,538.81,Martes,No,0
+PED-0241,Sureste,Hogar,17.56,899.8,Terrestre,Alta,10,12,597.43,Martes,No,0
+PED-0242,Sureste,Deportes,10.68,788.5,Mensajería local,Urgente,10,12,400.81,Miércoles,Sí,0
+PED-0243,Centro,Belleza,0.1,915.6,Terrestre,Alta,10,31,518.84,Miércoles,Sí,1
+PED-0244,Occidente,Hogar,6.11,704.4,Terrestre,Media,8,34,424.89,Jueves,No,0
+PED-0245,Centro,Hogar,6.81,476.9,Terrestre,Alta,7,23,100.36,Domingo,Sí,1
+PED-0246,Occidente,Belleza,,186.4,Mensajería local,Alta,2,40,233.66,Jueves,No,0
+PED-0247,Sureste,Electrónica,0.17,708,Mensajería local,Baja,4,33,381.31,Lunes,No,0
+PED-0248,Sureste,Deportes,15.56,723.6,Mensajería local,Alta,2,15,458.23,Sábado,Sí,1
+PED-0249,Centro,Electrónica,2.73,5,Terrestre,Baja,10,34,103.48,Martes,No,1
+PED-0250,Occidente,Electrónica,3.55,778.7,Aéreo,Baja,5,4,416.19,Martes,No,0
+PED-0251,Sureste,Hogar,0.73,1291.6,Terrestre,Baja,3,41,572.49,Martes,No,0
+PED-0252,Norte,Electrónica,0.1,657.5,Aéreo,Media,1,25,442.85,Viernes,No,0
+PED-0253,Occidente,Deportes,0.1,5,Terrestre,Urgente,5,20,61.61,Jueves,Sí,0
+PED-0254,Sureste,Hogar,7.46,789.8,Mensajería local,Media,1,21,412.26,Martes,No,0
+PED-0255,Norte,Hogar,0.1,550.3,Mensajería local,Alta,5,36,286.68,Lunes,No,0
+PED-0256,Norte,Ropa,9.63,949.8,Aéreo,Urgente,10,7,642.78,Lunes,No,0
+PED-0257,Occidente,Belleza,6.31,407.9,Aéreo,Media,8,16,259.57,Domingo,No,0
+PED-0258,Sureste,Electrónica,13.8,957.7,Terrestre,Media,4,18,603.57,Miércoles,No,0
+PED-0259,Occidente,Deportes,5.54,975.9,Aéreo,Urgente,10,36,525.62,Martes,Sí,1
+PED-0260,Sureste,Ropa,8.38,171.5,Mensajería local,Media,3,20,320.11,Domingo,Sí,0
+PED-0261,Centro,Electrónica ,2.59,806.1,Aéreo,Baja,9,36,585.39,Lunes,No,0
+PED-0262,Centro,Belleza,0.72,1003,Aéreo,Alta,9,3,623.33,Jueves,No,0
+PED-0263,Centro,Hogar,8.13,556.2,Aéreo,Media,10,4,243.81,Martes,Sí,0
+PED-0264,Sureste,Ropa,1.22,855.8,Mensajería local,Alta,1,17,536.44,Sábado,Sí,0
+PED-0265,Centro,Belleza,5.38,1312.2,Terrestre,Baja,10,39,771.15,Jueves,No,0
+PED-0266,Occidente,Electrónica ,16.54,342.5,Terrestre,Media,9,28,443.51,Jueves,No,0
+PED-0267,Norte,Belleza,2.77,5,Aéreo,Alta,5,25,152.34,Jueves,No,0
+PED-0268,Norte,Belleza,6.55,237.4,Terrestre,Alta,7,5,110.47,Sábado,No,0
+PED-0269,Centro,Ropa,0.7,77.9,Terrestre,Alta,5,3,111.52,Jueves,No,0
+PED-0270,Norte,Belleza,0.96,829.7,Aéreo,Baja,8,31,354.31,Jueves,Sí,0
+PED-0271,Occidente,Electrónica,11.16,1027.9,Terrestre,Urgente,10,42,581.16,Martes,No,1
+PED-0272,Sureste,Deportes,12.02,713.8,Mensajería local,Alta,2,7,584.39,Jueves,Sí,0
+PED-0273,Centro,Electrónica,10.18,788.4,Terrestre,Media,1,27,535.33,Sábado,Sí,1
+PED-0274,Sureste,Belleza,4.46,813.6,Aéreo,Urgente,7,23,639.65,Domingo,Sí,0
+PED-0275,Sureste,Hogar,0.1,47.3,Terrestre,Media,2,37,104.08,Lunes,No,0
+PED-0276,Centro,Ropa,11.77,1273.3,Terrestre,Alta,8,15,695.99,Viernes,No,1
+PED-0277,Norte,Electrónica,0.1,5,Terrestre,Urgente,1,17,120.53,Martes,No,0
+PED-0278,Norte,Belleza,9.21,23.9,Aéreo,Media,6,30,243.66,Viernes,No,0
+PED-0279,Sureste,Belleza,6.41,354.6,Aéreo,Urgente,10,36,226.58,Viernes,No,0
+PED-0280,Norte,Hogar,8.41,476.1,Mensajería local,Urgente,1,14,341.76,Jueves,Sí,0
+PED-0281,Occidente,Electrónica,0.1,590.7,Aéreo,Alta,10,31,509.66,Viernes,No,1
+PED-0282,Norte,Electrónica,3.3,830.9,Mensajería local,Baja,1,0,517.92,Lunes,Sí,0
+PED-0283,Sureste,Ropa,10.28,124.4,Mensajería local,Urgente,10,12,182.96,Jueves,No,0
+PED-0284,Sureste,Hogar,2.43,295,Mensajería local,Media,3,0,253.09,Miércoles,No,0
+PED-0285,Sureste,Ropa,6.44,5,Terrestre,Media,8,44,39.44,Jueves,No,0
+PED-0286,Sureste,Hogar,3.11,403.3,Terrestre,Baja,5,0,348.07,Domingo,Sí,0
+PED-0287,Sureste,Ropa,4.41,516.9,Mensajería local,Baja,10,33,410.93,Sábado,Sí,0
+PED-0288,Norte,Belleza,0.1,34.6,Aéreo,Urgente,9,12,160.92,Jueves,No,0
+PED-0289,Sureste,Electrónica,16.76,5,Terrestre,Urgente,5,28,291.39,Lunes,No,0
+PED-0290,Centro,Ropa,13.09,719.4,Terrestre,Urgente,7,21,478.96,Jueves,No,0
+PED-0291,Centro,Hogar,1.15,716.6,Mensajería local,Media,4,35,378.98,Sábado,No,0
+PED-0292,Occidente,Ropa,1,1405.3,Aéreo,Baja,9,38,826.14,Miércoles,No,0
+PED-0293,Centro,Ropa,2.56,198.3,Terrestre,Urgente,8,32,175.97,Sábado,Sí,0
+PED-0294,Norte,Ropa,0.1,663.4,Terrestre,Alta,7,12,298.32,Miércoles,Sí,0
+PED-0295,Occidente,Hogar,9.82,5,Mensajería local,Baja,2,36,255.7,Viernes,Sí,0
+PED-0296,Centro,Belleza,16.44,98.7,Mensajería local,Urgente,7,30,175.62,Sábado,No,0
+PED-0297,Centro,Hogar,0.38,128.2,Aéreo,Alta,6,10,125.46,Viernes,No,0
+PED-0298,Centro,Hogar,10.38,1072.4,Terrestre,Alta,2,31,597.04,Domingo,No,0
+PED-0299,Occidente,Electrónica,14.15,523.9,Terrestre,Alta,5,30,310.63,Lunes,No,0
+PED-0300,Occidente,Deportes,6.13,5,Mensajería local,Baja,8,26,107.69,Domingo,No,0
+PED-0301,Centro,Belleza,11.32,601,Mensajería local,Alta,6,26,480.75,Miércoles,No,0
+PED-0302,Norte,Hogar,4.01,5,Terrestre,Alta,4,41,71.15,Martes,Sí,0
+PED-0303,Sureste,Belleza,3.88,449.9,Terrestre,Alta,3,4,161.43,Miércoles,No,0
+PED-0304,Centro,Hogar,12.95,1250.2,Terrestre,Media,5,6,614.63,Domingo,Sí,0
+PED-0305,Norte,Hogar,0.1,783,Aéreo,Urgente,4,22,439.52,Viernes,No,0
+PED-0306,Sureste,Ropa,4.69,722.1,Mensajería local,Alta,8,35,425.24,Viernes,Sí,0
+PED-0307,Centro,Ropa,8.56,86.8,Aéreo,Baja,5,43,23.54,Domingo,No,0
+PED-0308,Centro,Hogar,10.69,370.9,Mensajería local,Urgente,9,44,189.75,Miércoles,No,0
+PED-0309,Occidente,Ropa,0.34,607.9,Aéreo,Baja,4,0,349.7,Jueves,No,0
+PED-0310,Norte,Ropa,6.19,751.7,Mensajería local,Media,2,5,410.85,Miércoles,No,0
+PED-0311,Centro,Ropa,9.87,1502,Aéreo,Baja,8,6,708.28,Domingo,No,1
+PED-0312,Norte,Hogar,0.1,977.3,Terrestre,Media,5,8,584.65,Viernes,No,0
+PED-0313,Centro,Hogar,4.74,736.7,Terrestre,Media,1,3,515.01,Domingo,No,0
+PED-0314,Occidente,Belleza,10.11,653.3,Mensajería local,Media,5,0,390.52,Miércoles,Sí,1
+PED-0315,Occidente,Ropa,8.85,382.8,Mensajería local,Urgente,1,31,163.96,Lunes,Sí,0
+PED-0316,Sureste,Belleza,1.36,473.6,Aéreo,Baja,5,19,392.52,Jueves,No,0
+PED-0317,Sureste,Belleza,6.6,124.3,Mensajería local,Alta,4,7,177.55,Sábado,Sí,1
+PED-0318,Norte,Ropa,0.1,813.4,Terrestre,Alta,8,32,534.17,Domingo,Sí,0
+PED-0319,Norte,Ropa,0.1,1134.2,Mensajería local,Urgente,8,7,629.76,Domingo,No,0
+PED-0320,Norte,Belleza,24.69,508.5,Mensajería local,Urgente,9,41,450.11,Miércoles,No,0
+PED-0321,Norte,Ropa,8,49.8,Mensajería local,Media,10,22,216.98,Sábado,No,0
+PED-0322,Centro,Hogar,1.22,645,Mensajería local,Media,2,30,369,Jueves,No,0
+PED-0323,Occidente,Deportes,0.57,100.3,Terrestre,Media,5,15,22.75,Jueves,No,0
+PED-0324,Norte,Deportes,7.15,752.2,Mensajería local,Alta,10,43,422.74,Sábado,Sí,0
+PED-0325,Sureste,Electrónica ,9.69,1025.7,Terrestre,Urgente,5,11,514.08,Sábado,Sí,0
+PED-0326,Occidente,Hogar,0.1,603.6,Terrestre,Media,9,10,382.73,Jueves,No,0
+PED-0327,Centro,Belleza,7.34,272.5,Mensajería local,Urgente,4,43,269.29,Viernes,Sí,0
+PED-0328,Sureste,Ropa,6.63,1205,Mensajería local,Baja,9,39,507.07,Sábado,Sí,1
+PED-0329,Sureste,Ropa,0.1,1244.7,Terrestre,Baja,5,39,627.76,Viernes,Sí,0
+PED-0330,Centro,Deportes,1.2,741.8,Aéreo,Media,8,12,457.15,Sábado,Sí,0
+PED-0331,Occidente,Deportes,6.07,509.8,Mensajería local,Baja,1,44,334.19,Miércoles,Sí,0
+PED-0332,Centro,Ropa,18.21,975.5,Mensajería local,Baja,10,7,544.4,Viernes,No,1
+PED-0333,Norte,Deportes,0.1,675.2,Aéreo,Baja,9,24,507.51,Sábado,No,0
+PED-0334,Sureste,Electrónica,13.93,330.9,Terrestre,Media,10,12,288.58,Domingo,No,1
+PED-0335,Occidente,Ropa,16.48,690.6,Mensajería local,Baja,4,42,564.14,Sábado,No,0
+PED-0336,Occidente,Ropa,10.26,813.5,Aéreo,Media,10,21,563.78,Viernes,No,1
+PED-0337,Centro,Electrónica,8.72,644.1,Terrestre,Baja,4,12,432.82,Domingo,No,0
+PED-0338,Sureste,Hogar,10.68,269.6,Aéreo,Baja,10,6,254.75,Viernes,Sí,1
+PED-0339,Sureste,Belleza,7.17,842.1,Mensajería local,Alta,8,3,566.98,Jueves,No,0
+PED-0340,Occidente,Hogar,10.18,116.7,Terrestre,Alta,10,35,239.95,Lunes,Sí,0
+PED-0341,Centro,Electrónica,8.61,989.4,Mensajería local,Baja,4,40,651.2,Viernes,Sí,0
+PED-0342,Centro,Hogar,15.55,767.7,Aéreo,Urgente,4,5,481.75,Viernes,No,0
+PED-0343,Sureste,Electrónica,5.53,425.5,Aéreo,Urgente,3,28,312.89,Sábado,No,0
+PED-0344,Sureste,Belleza,13.81,363.7,Aéreo,Media,1,6,358.12,Viernes,No,0
+PED-0345,Sureste,Belleza,6.42,555.5,Mensajería local,Media,2,31,335.08,Domingo,No,0
+PED-0346,Norte,electronica,6.72,436.4,Mensajería local,Media,3,9,360.25,Martes,No,0
+PED-0347,Centro,Ropa,1.97,308.6,Mensajería local,Urgente,5,31,262.77,Miércoles,No,0
+PED-0348,Centro,Deportes,0.1,1116.7,Terrestre,Media,5,37,556.16,Miércoles,No,0
+PED-0349,Norte,Belleza,5.87,324.6,Aéreo,Urgente,6,35,290.24,Martes,No,0
+PED-0350,Norte,Electrónica,0.1,245.1,Aéreo,Baja,9,19,407.46,Miércoles,No,0
+PED-0351,Centro,Deportes,8.99,614.7,Aéreo,Baja,2,18,302.73,Lunes,No,0
+PED-0352,Centro,Hogar,11.05,797,Terrestre,Baja,3,14,424.24,Viernes,No,0
+PED-0353,Norte,Ropa,0.1,458.2,Terrestre,Media,9,4,247.4,Miércoles,Sí,1
+PED-0354,Centro,Belleza,4.44,5,Aéreo,Urgente,5,35,13.73,Viernes,No,1
+PED-0355,Sureste,Deportes,0.53,581.4,Aéreo,Alta,10,0,288.65,Sábado,Sí,0
+PED-0356,Norte,Ropa,8.18,5,Aéreo,Urgente,9,2,35.92,Viernes,No,0
+PED-0357,Sureste,Belleza,9.23,743,Aéreo,Baja,3,17,311.92,Viernes,No,0
+PED-0358,Occidente,Ropa,15.62,510,Mensajería local,Media,3,35,512.26,Sábado,No,0
+PED-0359,Norte,Belleza,12.7,605,Aéreo,Alta,7,10,457.44,Sábado,No,0
+PED-0360,Occidente,Belleza,14.27,141,Terrestre,Alta,9,22,435.83,Lunes,Sí,0
+PED-0361,Centro,Hogar,0.58,219,Aéreo,Media,10,35,208.93,Domingo,No,0
+PED-0362,Occidente,Deportes,13.37,830.7,Aéreo,Media,9,37,559.06,Miércoles,Sí,0
+PED-0363,Occidente,Electrónica,0.1,696.3,Aéreo,Alta,9,8,369.8,Sábado,No,0
+PED-0364,Norte,Hogar,12.85,673.8,Aéreo,Urgente,10,34,629.26,Sábado,No,0
+PED-0365,Sureste,Ropa,6.54,631,Terrestre,Media,1,5,415.27,Jueves,Sí,0
+PED-0366,Occidente,Hogar,8.04,221.5,Terrestre,Baja,4,10,194.62,Sábado,No,1
+PED-0367,Norte,Belleza,0.1,559.2,Mensajería local,Alta,2,37,338.88,Sábado,Sí,0
+PED-0368,Norte,Belleza,0.1,673.7,Mensajería local,Media,4,3,468.67,Domingo,Sí,0
+PED-0369,Norte,Ropa,14.07,305.4,Aéreo,Urgente,1,9,455.76,Jueves,Sí,0
+PED-0370,Centro,Belleza,11.49,1346.9,Terrestre,Urgente,1,37,691.47,Lunes,Sí,0
+PED-0371,Norte,Belleza,8.65,397.5,Mensajería local,Baja,2,21,343.14,Viernes,Sí,0
+PED-0372,Sureste,Electrónica,0.1,486.8,Mensajería local,Baja,2,2,291.29,Martes,No,0
+PED-0373,Centro,Ropa,2.99,1360.1,Mensajería local,Alta,10,10,706.11,Sábado,No,0
+PED-0374,Sureste,Belleza,0.1,225.8,Mensajería local,Urgente,2,15,58.77,Lunes,Sí,0
+PED-0375,Occidente,Hogar,1.03,1141.1,Aéreo,Alta,9,37,769.09,Jueves,No,0
+PED-0376,Centro,Deportes,5.87,1496.3,Aéreo,Media,8,34,773.94,Lunes,No,0
+PED-0377,Sureste,Ropa,8.17,634.5,Mensajería local,Media,8,34,435.72,Domingo,Sí,0
+PED-0378,Occidente,Hogar,5.06,190.6,Terrestre,Urgente,5,31,299.28,Lunes,No,0
+PED-0379,Centro,Ropa,0.1,410.5,Terrestre,Alta,1,5,228.02,Miércoles,No,0
+PED-0380,Centro,Ropa,5.1,905.7,Aéreo,Media,1,24,494.35,Martes,No,0
+PED-0381,Norte,Ropa,0.1,640.5,Aéreo,Baja,5,31,493.95,Viernes,Sí,0
+PED-0382,Occidente,Belleza,7.37,168.3,Mensajería local,Media,8,45,263.99,Jueves,No,0
+PED-0383,Centro,Hogar,10.39,1273.6,Mensajería local,Media,9,33,689.48,Martes,Sí,0
+PED-0384,Norte,Belleza,15.74,759.8,Aéreo,Media,7,35,,Sábado,Sí,0
+PED-0385,Sureste,Ropa,15.51,486.3,Aéreo,Baja,3,43,521.32,Viernes,Sí,1
+PED-0386,Norte,Deportes,5.37,513.1,Terrestre,Urgente,4,18,412.14,Viernes,No,0
+PED-0387,Centro,Hogar,0.1,713.1,Terrestre,Urgente,8,3,272.29,Viernes,No,1
+PED-0388,Norte,Hogar,16.8,980,Mensajería local,Urgente,7,21,622.52,Lunes,No,0
+PED-0389,Occidente,Ropa,8.76,921.7,Mensajería local,Baja,10,2,,Martes,No,0
+PED-0390,Norte,Belleza,11.88,1114.1,Terrestre,Urgente,3,37,650.6,Domingo,No,0
+PED-0391,Norte,Ropa,2.98,510.2,Mensajería local,Urgente,6,32,426.05,Jueves,No,0
+PED-0392,Centro,Electrónica,15.91,90.3,Aéreo,Alta,6,15,237.94,Viernes,No,0
+PED-0393,Norte,Belleza,10.32,742.8,Mensajería local,Urgente,8,15,400.39,Jueves,No,0
+PED-0394,Centro,Ropa,9.92,781.6,Mensajería local,Media,4,13,379.99,Jueves,No,0
+PED-0395,Norte,Hogar,17.94,1068.2,Aéreo,Alta,9,39,742.83,Domingo,No,0
+PED-0396,Occidente,Hogar,6.99,606.9,Mensajería local,Media,6,10,368.3,Miércoles,No,0
+PED-0397,Sureste,Electrónica,10.08,601.4,Aéreo,Media,7,12,326.59,Sábado,No,0
+PED-0398,Centro,Electrónica,10.19,437.7,Terrestre,Alta,6,18,471.74,Jueves,No,0
+PED-0399,Norte,electronica,8.27,21.5,Mensajería local,Urgente,6,14,81.9,Miércoles,Sí,0
+PED-0400,Norte,Ropa,0.1,204.1,Mensajería local,Alta,9,41,210.39,Domingo,No,1
+PED-0401,Norte,Ropa,5.02,5,Mensajería local,Media,3,44,223.39,Lunes,No,0
+PED-0402,Centro,Electrónica,5.35,995.2,Aéreo,Alta,4,13,621.46,Domingo,Sí,1
+PED-0403,Sureste,Ropa,,329,Mensajería local,Urgente,4,45,357.14,Domingo,Sí,0
+PED-0404,Centro,Hogar,0.1,833.7,Terrestre,Urgente,6,19,493.13,Martes,Sí,0
+PED-0405,Centro,Ropa,0.1,1151.1,Mensajería local,Alta,5,19,377.15,Lunes,No,0
+PED-0406,Sureste,Hogar,9.08,582.7,Terrestre,Baja,8,44,298.16,Jueves,Sí,1
+PED-0407,Centro,Electrónica,0.1,84.6,Aéreo,Urgente,5,31,242.71,Viernes,No,1
+PED-0408,Centro,Belleza,0.1,520.5,Terrestre,Alta,2,10,188.25,Domingo,No,0
+PED-0409,Centro,Deportes,8.99,5,Mensajería local,Urgente,5,20,95.26,Miércoles,Sí,0
+PED-0410,Norte,Belleza,0.1,754.1,Terrestre,Urgente,5,28,,Domingo,No,0
+PED-0411,Sureste,Hogar,8.24,928.2,Aéreo,Baja,7,22,586.91,Viernes,Sí,1
+PED-0412,Occidente,Hogar,0.1,635.7,Mensajería local,Media,9,12,334.83,Lunes,Sí,0
+PED-0413,Occidente,Belleza,4.34,1019.9,Mensajería local,Urgente,8,9,510.81,Sábado,No,0
+PED-0414,Occidente,Hogar,6.94,5,Mensajería local,Alta,3,39,139.52,Lunes,Sí,0
+PED-0415,Norte,Ropa,7.2,5,Terrestre,Alta,1,38,,Viernes,Sí,0
+PED-0416,Occidente,Ropa,,5,Aéreo,Media,1,40,187.26,Lunes,No,0
+PED-0417,Centro,Deportes,9.1,15.8,Mensajería local,Media,5,45,240.46,Sábado,No,0
+PED-0418,Norte,Deportes,,1434.8,Terrestre,Media,1,31,641.58,Jueves,No,0
+PED-0419,Sureste,Hogar,5.73,365.7,Mensajería local,Urgente,8,13,346.67,Sábado,No,0
+PED-0420,Occidente,Ropa,9.33,1225.6,Terrestre,Media,7,37,722.71,Sábado,No,0
+PED-0421,Sureste,Belleza,18.58,1025.2,Terrestre,Urgente,2,37,708.39,Viernes,No,0
+PED-0422,Occidente,Ropa,4.19,529.2,Aéreo,Media,8,34,382.45,Viernes,Sí,0
+PED-0423,Occidente,Ropa,3.01,902.7,Aéreo,Media,10,20,422.31,Miércoles,Sí,0
+PED-0424,Occidente,Ropa,1.5,5,Mensajería local,Baja,5,43,110.84,Domingo,Sí,0
+PED-0425,Norte,Electrónica ,17.53,5,Aéreo,Alta,8,2,299.25,Lunes,Sí,1
+PED-0426,Sureste,Hogar,8.4,1148.3,Terrestre,Urgente,10,34,664.55,Jueves,Sí,0
+PED-0427,Occidente,Electrónica,11.95,426.8,Terrestre,Alta,8,23,376.1,Martes,Sí,0
+PED-0428,Norte,Deportes,3.78,931.5,Terrestre,Media,6,38,637.71,Martes,No,0
+PED-0429,Norte,Belleza,7.44,1044.3,Terrestre,Baja,1,32,623.4,Domingo,No,1
+PED-0430,Centro,Deportes,0.1,529.6,Mensajería local,Alta,8,14,376.17,Jueves,No,0
+PED-0431,Centro,Ropa,2.64,5,Aéreo,Alta,8,29,,Miércoles,Sí,1
+PED-0432,Sureste,Ropa,2.43,373.3,Aéreo,Alta,1,11,288.35,Domingo,No,1
+PED-0433,Occidente,Electrónica,4.76,972,Mensajería local,Urgente,1,28,,Lunes,No,0
+PED-0434,Centro,Belleza,6.88,789.8,Aéreo,Alta,3,41,495.15,Jueves,No,0
+PED-0435,Centro,Electrónica,5.28,589.4,Terrestre,Media,8,16,536.06,Viernes,Sí,1
+PED-0436,Centro,Ropa,2.32,154.2,Aéreo,Urgente,5,1,184.42,Domingo,Sí,0
+PED-0437,Norte,Belleza,20.62,1038.2,Aéreo,Urgente,10,26,658.01,Jueves,Sí,0
+PED-0438,Centro,Belleza,4.83,619.5,Aéreo,Urgente,2,17,358.4,Martes,No,0
+PED-0439,Centro,Ropa,0.1,960,Terrestre,Media,3,1,484.35,Domingo,No,0
+PED-0440,Occidente,Deportes,12.7,530.7,Terrestre,Urgente,5,21,285.33,Miércoles,Sí,0
+PED-0441,Occidente,Deportes,4.9,1705.3,Aéreo,Baja,10,16,881.06,Viernes,No,0
+PED-0442,Occidente,Deportes,0.1,624.4,Terrestre,Alta,1,28,322.95,Domingo,No,1
+PED-0443,Sureste,Belleza,,509.8,Terrestre,Media,10,23,343.83,Miércoles,No,0
+PED-0444,Norte,Ropa,18.45,212.3,Terrestre,Urgente,4,38,145.75,Jueves,No,0
+PED-0445,Occidente,Hogar,3.42,742.4,Terrestre,Media,2,33,502.96,Viernes,Sí,0
+PED-0446,Sureste,Deportes,6.25,9,Terrestre,Baja,10,19,129.98,Lunes,No,0
+PED-0447,Norte,Deportes,16.35,1527.9,Aéreo,Media,3,7,671.38,Viernes,Sí,0
+PED-0448,Norte,Electrónica,0.1,356.9,Terrestre,Alta,10,13,266.32,Viernes,No,0
+PED-0449,Centro,Hogar,9.3,111.2,Terrestre,Urgente,9,31,177.55,Martes,No,0
+PED-0450,Occidente,Deportes,4.98,5,Terrestre,Baja,4,31,155.32,Jueves,No,0
+PED-0451,Sureste,Belleza,0.1,5,Aéreo,Media,2,31,77.21,Sábado,No,0
+PED-0452,Occidente,Electrónica,0.1,903.6,Mensajería local,Media,7,45,435.54,Miércoles,No,0
+PED-0453,Norte,Deportes,3.76,5,Terrestre,Media,1,22,187.09,Sábado,No,0
+PED-0454,Sureste,Electrónica,10.13,385.4,Terrestre,Urgente,7,45,519.08,Martes,Sí,0
+PED-0455,Centro,Electrónica,0.1,326.9,Mensajería local,Media,7,43,131.31,Viernes,Sí,0
+PED-0456,Occidente,Ropa,12.11,745,Terrestre,Baja,5,24,521.37,Jueves,Sí,0
+PED-0457,Norte,Electrónica,11.82,5,Terrestre,Media,5,22,232,Lunes,No,0
+PED-0458,Sureste,Deportes,2.62,1177.3,Aéreo,Urgente,7,24,801.25,Sábado,No,0
+PED-0459,Norte,Belleza,4.12,915.5,Mensajería local,Urgente,8,15,558.7,Lunes,No,1
+PED-0460,Centro,Electrónica,11.73,5,Aéreo,Media,4,37,200.74,Miércoles,No,0
+PED-0461,Occidente,Belleza,12.98,720.5,Aéreo,Urgente,7,38,530.75,Viernes,No,0
+PED-0462,Centro,Ropa,0.1,1180.2,Mensajería local,Alta,5,10,568.2,Martes,No,1
+PED-0463,Centro,Electrónica,15.85,1308.5,Mensajería local,Urgente,1,9,729.4,Jueves,No,1
+PED-0464,Occidente,Deportes,0.1,251.2,Aéreo,Urgente,3,0,165.59,Viernes,No,0
+PED-0465,Norte,Deportes,10.57,1275.3,Terrestre,Urgente,7,43,673.75,Viernes,No,0
+PED-0466,Norte,Deportes,12.86,5,Terrestre,Baja,5,10,273.78,Sábado,No,0
+PED-0467,Occidente,Deportes,0.1,851.5,Aéreo,Alta,2,43,521.71,Domingo,No,0
+PED-0468,Centro,Belleza,0.1,5,Aéreo,Media,7,1,-8.4,Lunes,No,0
+PED-0469,Sureste,Belleza,0.59,460.8,Aéreo,Alta,7,36,210.26,Sábado,Sí,0
+PED-0470,Occidente,Hogar,12.41,5,Mensajería local,Alta,3,34,72.39,Viernes,No,0
+PED-0471,Centro,Deportes,0.67,792,Aéreo,Urgente,7,43,408.5,Martes,Sí,0
+PED-0472,Norte,Belleza,2.36,473.8,Mensajería local,Baja,7,11,304.97,Domingo,Sí,0
+PED-0473,Centro,Ropa,13.44,369.5,Mensajería local,Urgente,2,44,445.11,Domingo,No,0
+PED-0474,Centro,Ropa,1.04,545.2,Terrestre,Baja,6,7,303.89,Sábado,No,0
+PED-0475,Sureste,Hogar,1.1,85.2,Terrestre,Media,2,18,106.01,Domingo,No,0
+PED-0476,Centro,Hogar,0.1,787.6,Terrestre,Baja,5,23,445.72,Sábado,Sí,0
+PED-0477,Centro,Hogar,4.84,191.1,Mensajería local,Media,8,30,182.21,Miércoles,No,0
+PED-0478,Sureste,Electrónica,22.63,390.7,Aéreo,Baja,10,20,436.59,Jueves,No,0
+PED-0479,Sureste,Ropa,1.01,755.5,Aéreo,Alta,9,35,497.78,Martes,Sí,1
+PED-0480,Centro,Hogar,6.51,536.8,Mensajería local,Baja,1,21,347.99,Jueves,No,0
+PED-0481,Occidente,Deportes,2.76,418.4,Terrestre,Media,1,17,206.28,Martes,No,0
+PED-0482,Norte,Belleza,10.8,512.2,Terrestre,Alta,2,41,446.78,Martes,No,0
+PED-0483,Occidente,Belleza,5.16,836.4,Terrestre,Alta,3,11,439.58,Domingo,No,0
+PED-0484,Occidente,Hogar,7.7,522.8,Mensajería local,Baja,6,8,366.58,Martes,Sí,0
+PED-0485,Centro,Hogar,7.35,436.8,Aéreo,Urgente,2,20,362,Jueves,No,0
+PED-0486,Norte,Ropa,0.1,781.5,Terrestre,Media,8,12,561.3,Miércoles,No,0
+PED-0487,Norte,Electrónica,4.84,1224.1,Terrestre,Urgente,5,0,537.37,Jueves,Sí,0
+PED-0488,Sureste,Ropa,14.97,1363,Aéreo,Alta,7,10,774.88,Viernes,No,1
+PED-0489,Sureste,Electrónica,2.3,408,Aéreo,Baja,3,17,125.84,Jueves,No,0
+PED-0490,Centro,Electrónica,2.87,314.6,Aéreo,Urgente,8,0,176.03,Domingo,No,0
+PED-0491,Norte,Hogar,1.88,704.5,Aéreo,Alta,5,4,454.32,Lunes,No,0
+PED-0492,Norte,Deportes,11.62,1120.1,Terrestre,Alta,10,35,703.36,Viernes,No,1
+PED-0493,Occidente,Hogar,12.55,5,Mensajería local,Alta,5,2,208.55,Domingo,Sí,0
+PED-0494,Norte,Ropa,7.97,759,Aéreo,Media,6,3,411.05,Sábado,No,0
+PED-0495,Sureste,Ropa,8.44,311.3,Terrestre,Alta,7,12,332.39,Viernes,Sí,0
+PED-0496,Occidente,Ropa,4.17,189.9,Mensajería local,Alta,9,14,107.05,Domingo,Sí,0
+PED-0497,Norte,Hogar,12.72,1168.1,Mensajería local,Baja,4,32,653.79,Miércoles,No,0
+PED-0498,Centro,Belleza,4.19,199,Terrestre,Urgente,3,38,265.71,Jueves,Sí,1
+PED-0499,Centro,Deportes,2.92,628.9,Aéreo,Baja,7,35,255.12,Domingo,Sí,1
+PED-0500,Sureste,Belleza,4.38,149.6,Mensajería local,Baja,7,26,217.24,Domingo,Sí,1
+PED-0501,Norte,Ropa,0.1,977.2,Terrestre,Urgente,10,30,438.13,Miércoles,No,0
+PED-0502,Centro,Ropa,0.1,726.9,Aéreo,Alta,6,20,329.6,Lunes,Sí,0
+PED-0503,Occidente,Hogar,10.5,738.3,Terrestre,Baja,4,25,525.54,Sábado,Sí,0
+PED-0504,Centro,Deportes,4.94,457.2,Mensajería local,Baja,10,28,308.16,Viernes,Sí,0
+PED-0505,Centro,Ropa,4.06,257.2,Aéreo,Urgente,7,1,280.59,Domingo,Sí,0
+PED-0506,Centro,Belleza,5.99,954.2,Mensajería local,Baja,3,18,654.97,Sábado,Sí,0
+PED-0507,Sureste,Deportes,16.79,467.6,Terrestre,Alta,4,35,473.91,Viernes,No,1
+PED-0508,Occidente,Ropa,0.1,843.4,Mensajería local,Baja,8,20,377.2,Martes,No,0
+PED-0509,Centro,Ropa,0.1,148.1,Aéreo,Urgente,2,2,33.81,Miércoles,No,0
+PED-0510,Centro,Hogar,0.1,1023.9,Aéreo,Alta,4,21,502.29,Lunes,No,0
+PED-0511,Centro,Electrónica,5.95,1030.2,Terrestre,Urgente,9,29,467.77,Lunes,No,0
+PED-0512,Sureste,Hogar,4.74,5,Mensajería local,Alta,7,36,148.81,Domingo,No,0
+PED-0513,Centro,Belleza,0.1,372.9,Mensajería local,Urgente,3,13,354.72,Miércoles,No,0
+PED-0514,Occidente,Deportes,8.41,958.2,Terrestre,Alta,6,2,526.39,Martes,No,0
+PED-0515,Occidente,Electrónica,5.84,295.6,Aéreo,Media,3,24,253.89,Sábado,No,1
+PED-0516,Sureste,Belleza,0.1,574.5,Terrestre,Urgente,6,17,,Viernes,No,1
+PED-0517,Occidente,Ropa,4.32,1291.4,Mensajería local,Urgente,5,38,709.16,Sábado,Sí,0
+PED-0518,Norte,Belleza,14.01,612.5,Terrestre,Alta,6,26,423.49,Miércoles,No,0
+PED-0519,Occidente,Deportes,7.98,1138.4,Terrestre,Media,3,20,433.9,Lunes,No,0
+PED-0520,Norte,Hogar,5.32,370,Terrestre,Media,9,9,167.08,Martes,No,0
+PED-0521,Sureste,Belleza,0.1,1181.7,Mensajería local,Urgente,5,43,,Martes,Sí,1
+PED-0522,Occidente,Belleza,6.19,354.3,Aéreo,Urgente,3,22,370.06,Lunes,No,0
+PED-0523,Norte,Electrónica,0.1,18.8,Aéreo,Baja,6,32,320.71,Martes,Sí,0
+PED-0524,Occidente,Hogar,13.14,94,Aéreo,Alta,9,22,272.51,Sábado,No,0
+PED-0525,Centro,Deportes,6.88,502.3,Aéreo,Media,9,40,364.42,Martes,No,0
+PED-0526,Norte,Hogar,0.1,5,Terrestre,Baja,10,15,216.31,Sábado,Sí,1
+PED-0527,Occidente,Deportes,4.59,716.7,Mensajería local,Alta,1,9,474.48,Jueves,Sí,0
+PED-0528,Norte,Hogar,8.41,259.6,Terrestre,Media,7,31,211.17,Viernes,No,0
+PED-0529,Centro,Electrónica,18.56,659,Terrestre,Baja,2,12,584.69,Miércoles,No,1
+PED-0530,Centro,Electrónica,7.2,912.8,Aéreo,Baja,4,16,475.4,Miércoles,No,0
+PED-0531,Occidente,Hogar,9.96,61.2,Aéreo,Media,8,25,244.87,Domingo,No,0
+PED-0532,Centro,Electrónica,10.52,706,Mensajería local,Baja,5,37,493.63,Martes,No,0
+PED-0533,Occidente,Deportes,0.39,123,Terrestre,Baja,2,24,-6.79,Viernes,Sí,0
+PED-0534,Centro,Electrónica,5.83,5,Mensajería local,Media,5,11,89.13,Viernes,No,0
+PED-0535,Sureste,Deportes,0.1,5,Aéreo,Urgente,10,44,60.19,Jueves,Sí,1
+PED-0536,Centro,Ropa,1.6,93.3,Aéreo,Urgente,6,14,170.65,Viernes,Sí,0
+PED-0537,Centro,Electrónica,10.88,378.4,Terrestre,Alta,5,36,489.3,Martes,No,1
+PED-0538,Centro,Electrónica,14.27,529.6,Mensajería local,Media,3,12,437.11,Martes,No,0
+PED-0539,Norte,Ropa,,1450,Aéreo,Media,3,7,721.5,Lunes,No,0
+PED-0540,Norte,Hogar,17.33,125.9,Aéreo,Alta,9,45,299.45,Domingo,Sí,0
+PED-0541,Centro,Ropa,5.31,273,Mensajería local,Alta,9,45,236.36,Martes,No,0
+PED-0542,Centro,Ropa,0.84,120.3,Aéreo,Baja,6,29,82.22,Lunes,No,0
+PED-0543,Occidente,Ropa,3.1,593.2,Mensajería local,Media,1,35,529.2,Lunes,Sí,1
+PED-0544,Sureste,Belleza,13.22,307.7,Aéreo,Alta,6,15,187.56,Domingo,No,0
+PED-0545,Norte,Ropa,3.14,1148.2,Terrestre,Baja,7,20,528.04,Miércoles,No,0
+PED-0546,Norte,Deportes,6.93,486.6,Aéreo,Media,7,19,449.97,Sábado,Sí,1
+PED-0547,Centro,Ropa,3.09,183.1,Terrestre,Media,7,37,190.9,Domingo,No,0
+PED-0548,Sureste,Ropa,2.44,542.5,Mensajería local,Alta,8,10,360.17,Sábado,Sí,0
+PED-0549,Sureste,Electrónica,3.57,1473.7,Aéreo,Urgente,5,25,908.14,Martes,No,0
+PED-0550,Centro,Electrónica,2.22,1312.3,Terrestre,Media,6,18,695.29,Martes,No,0
+PED-0551,Centro,Hogar,14.62,28.6,Mensajería local,Baja,8,43,238.6,Martes,Sí,0
+PED-0552,Occidente,Belleza,0.1,425.9,Terrestre,Urgente,3,40,346.6,Miércoles,No,0
+PED-0553,Occidente,Ropa,8.77,5,Aéreo,Alta,1,0,113.14,Martes,Sí,0
+PED-0554,Occidente,Ropa,6.05,719.2,Mensajería local,Urgente,7,25,510.2,Domingo,No,0
+PED-0555,Centro,Belleza,6.59,93.4,Terrestre,Urgente,7,15,174.61,Miércoles,Sí,0
+PED-0556,Occidente,Hogar,4.41,666.3,Aéreo,Alta,6,2,399.41,Lunes,No,0
+PED-0557,Norte,Electrónica ,0.1,76.9,Aéreo,Alta,4,0,174.45,Miércoles,Sí,0
+PED-0558,Occidente,Ropa,6.9,547.2,Aéreo,Urgente,8,4,450.27,Jueves,No,0
+PED-0559,Centro,Ropa,5.22,324.7,Terrestre,Baja,6,3,357.78,Jueves,Sí,0
+PED-0560,Occidente,Hogar,8.95,1031.6,Aéreo,Media,8,30,587.99,Lunes,No,0
+PED-0561,Sureste,Belleza,14.09,5,Terrestre,Baja,4,45,164.76,Lunes,No,0
+PED-0562,Sureste,Deportes,1.1,268,Terrestre,Urgente,8,4,149.34,Viernes,Sí,1
+PED-0563,Occidente,Belleza,11.21,736.1,Terrestre,Baja,3,16,441.04,Viernes,No,1
+PED-0564,Norte,Hogar,7.65,5,Aéreo,Media,1,17,16.82,Viernes,No,1
+PED-0565,Centro,Electrónica ,0.1,285.2,Aéreo,Urgente,10,8,157.96,Domingo,Sí,0
+PED-0566,Occidente,Belleza,9.58,728.3,Mensajería local,Baja,4,19,372.14,Domingo,Sí,0
+PED-0567,Occidente,Electrónica,0.1,767,Terrestre,Alta,5,36,507.95,Viernes,No,1
+PED-0568,Centro,Electrónica,9.4,80.8,Mensajería local,Media,4,38,165.96,Martes,Sí,0
+PED-0569,Centro,Electrónica,0.1,399.2,Mensajería local,Alta,6,34,276.43,Martes,No,0
+PED-0570,Sureste,Belleza,8.26,5,Terrestre,Baja,4,25,147.39,Martes,No,0
+PED-0571,Centro,Hogar,4.98,1007.2,Aéreo,Media,9,37,478.72,Domingo,Sí,1
+PED-0572,Occidente,Ropa,3.16,442.5,Aéreo,Urgente,6,44,305.59,Jueves,Sí,0
+PED-0573,Sureste,Ropa,5.57,105.1,Aéreo,Urgente,2,37,277.43,Jueves,Sí,1
+PED-0574,Sureste,Deportes,8.27,541.6,Aéreo,Media,4,23,498.99,Domingo,No,0
+PED-0575,Sureste,Electrónica,0.53,811.1,Terrestre,Media,10,40,,Lunes,No,0
+PED-0576,Centro,Belleza,8.91,927.7,Mensajería local,Media,5,12,533.38,Lunes,No,0
+PED-0577,Occidente,Ropa,12.6,929.2,Aéreo,Baja,8,38,423.33,Sábado,No,0
+PED-0578,Occidente,Ropa,14.15,66.6,Terrestre,Alta,4,28,238.72,Miércoles,No,0
+PED-0579,Sureste,Ropa,0.1,195.3,Aéreo,Urgente,6,2,186.67,Sábado,No,0
+PED-0580,Occidente,Belleza,8.85,569.7,Terrestre,Urgente,2,43,473.19,Domingo,No,0
+PED-0581,Sureste,Deportes,4.2,183.1,Terrestre,Urgente,3,31,77.99,Sábado,No,0
+PED-0582,Occidente,Deportes,0.1,862.5,Aéreo,Media,7,20,336.38,Lunes,No,0
+PED-0583,Norte,Ropa,7.77,629.5,Mensajería local,Alta,7,33,431.01,Domingo,No,1
+PED-0584,Norte,Electrónica,0.71,782.9,Aéreo,Urgente,4,33,548.66,Jueves,Sí,0
+PED-0585,Centro,Ropa,5.05,752.8,Terrestre,Alta,10,17,414.11,Domingo,Sí,0
+PED-0586,Centro,Deportes,5.5,427.9,Aéreo,Baja,6,30,350.23,Domingo,No,0
+PED-0587,Occidente,Hogar,,832.7,Mensajería local,Media,6,34,481.45,Martes,Sí,1
+PED-0588,Occidente,Ropa,0.1,610.4,Terrestre,Alta,6,34,317.79,Lunes,No,0
+PED-0589,Sureste,Ropa,4.86,5,Mensajería local,Media,10,27,113,Sábado,Sí,0
+PED-0590,Norte,Ropa,7.17,492.1,Aéreo,Media,5,35,257.5,Lunes,Sí,0
+PED-0591,Sureste,Deportes,15.01,542.4,Aéreo,Baja,7,43,358.3,Domingo,Sí,0
+PED-0592,Centro,Hogar,4.25,673.3,Aéreo,Alta,9,25,389.03,Domingo,No,0
+PED-0593,Sureste,Hogar,7.17,496.4,Mensajería local,Alta,7,25,352.37,Martes,Sí,0
+PED-0594,Norte,Ropa,16.16,1038.7,Mensajería local,Baja,8,24,792.08,Sábado,No,1
+PED-0595,Norte,Hogar,11.95,5,Terrestre,Baja,4,36,145.61,Domingo,Sí,0
+PED-0596,Sureste,Hogar,3.46,605.4,Aéreo,Urgente,7,29,428.05,Martes,No,0
+PED-0597,Occidente,Hogar,11.39,635.1,Aéreo,Alta,4,7,464.78,Sábado,No,0
+PED-0598,Norte,Electrónica,0.89,1117.3,Aéreo,Alta,6,17,673.29,Jueves,No,0
+PED-0599,Centro,Electrónica,,510.7,Terrestre,Baja,5,28,431.04,Domingo,No,1
+PED-0600,Occidente,Ropa,12.05,792.9,Mensajería local,Baja,4,44,615.16,Viernes,No,0
+PED-0601,Centro,Deportes,0.17,464.7,Terrestre,Media,7,26,413.77,Sábado,Sí,0
+PED-0602,Sureste,Ropa,4.59,341.9,Aéreo,Baja,3,25,363.21,Viernes,Sí,1
+PED-0603,Sureste,Belleza,6.99,281.5,Aéreo,Media,9,42,257.02,Jueves,No,0
+PED-0604,Sureste,Electrónica,0.1,433.7,Aéreo,Urgente,2,15,270.82,Lunes,Sí,0
+PED-0605,Sureste,Belleza,5.69,251.5,Aéreo,Baja,3,41,329.91,Martes,No,0
+PED-0606,Occidente,Deportes,11.48,1272.9,Terrestre,Baja,9,43,660.07,Sábado,No,1
+PED-0607,Centro,Belleza,11.27,818.1,Mensajería local,Alta,10,6,450.55,Martes,No,0
+PED-0608,Centro,Deportes,,90.3,Mensajería local,Alta,4,15,44.64,Lunes,No,0
+PED-0609,Occidente,Hogar,5.96,179,Terrestre,Urgente,8,22,225.48,Sábado,Sí,1
+PED-0610,Norte,Deportes,1.1,586.8,Mensajería local,Baja,1,45,371.06,Domingo,No,0
+PED-0611,Sureste,Hogar,0.1,814.4,Mensajería local,Baja,1,28,528.06,Domingo,No,0
+PED-0612,Occidente,Deportes,15.44,563.3,Mensajería local,Baja,7,19,516.44,Martes,No,0
+PED-0613,Centro,Deportes,2.08,91.8,Aéreo,Urgente,4,6,182.17,Domingo,No,0
+PED-0614,Occidente,Hogar,0.1,865.7,Mensajería local,Media,7,6,427.95,Martes,Sí,0
+PED-0615,Centro,Deportes,7.09,692.5,Terrestre,Alta,5,45,399.98,Sábado,Sí,1
+PED-0616,Centro,Electrónica,7.25,156.8,Aéreo,Baja,6,23,427.47,Miércoles,Sí,1
+PED-0617,Occidente,Ropa,0.1,687.7,Mensajería local,Baja,5,3,391.83,Sábado,No,0
+PED-0618,Centro,Ropa,0.1,5,Mensajería local,Baja,6,12,16.46,Sábado,Sí,1
+PED-0619,Centro,Hogar,6.1,711.1,Terrestre,Media,8,36,387.14,Lunes,No,1
+PED-0620,Norte,Belleza,10.1,714.3,Aéreo,Baja,6,27,462.21,Martes,Sí,1
+PED-0621,Norte,Belleza,4.48,458.9,Mensajería local,Alta,10,35,370.28,Domingo,No,0
+PED-0622,Centro,Belleza,1.81,440.5,Terrestre,Media,6,43,335.16,Jueves,No,0
+PED-0623,Norte,Electrónica,5.8,593.8,Mensajería local,Baja,7,24,493.23,Martes,No,1
+PED-0624,Norte,Hogar,5.98,581.8,Aéreo,Baja,9,5,433.24,Sábado,No,0
+PED-0625,Sureste,Hogar,7.51,567.4,Aéreo,Alta,2,25,429.74,Sábado,No,0
+PED-0626,Occidente,Ropa,8.22,44.2,Aéreo,Alta,2,15,60.46,Lunes,Sí,0
+PED-0627,Norte,Hogar,0.1,108.9,Mensajería local,Alta,1,35,126.06,Viernes,Sí,0
+PED-0628,Centro,Hogar,7.98,915.6,Terrestre,Media,1,2,549.92,Sábado,No,0
+PED-0629,Centro,Hogar,8.15,5,Aéreo,Alta,7,4,144.56,Sábado,No,0
+PED-0630,Occidente,Deportes,1.82,181,Mensajería local,Baja,7,3,71.97,Sábado,No,0
+PED-0631,Sureste,Deportes,13.56,799.8,Terrestre,Baja,10,40,509.16,Martes,No,0
+PED-0632,Sureste,Deportes,0.1,718.3,Terrestre,Urgente,2,44,227.07,Sábado,Sí,0
+PED-0633,Norte,Ropa,0.1,532.5,Aéreo,Urgente,3,22,273.46,Martes,No,0
+PED-0634,Sureste,Deportes,13.66,1114.8,Mensajería local,Baja,5,41,611.44,Jueves,No,1
+PED-0635,Norte,Deportes,9.16,533.9,Aéreo,Alta,8,41,167.57,Martes,No,1
+PED-0636,Norte,Electrónica,6.66,122.6,Aéreo,Media,7,32,93.6,Miércoles,Sí,0
+PED-0637,Centro,Ropa,0.1,649.2,Mensajería local,Baja,6,27,341.9,Viernes,No,0
+PED-0638,Norte,Hogar,0.1,383.9,Mensajería local,Urgente,6,6,286.44,Martes,No,0
+PED-0639,Norte,Hogar,0.1,1326.8,Mensajería local,Alta,4,32,646.16,Domingo,Sí,0
+PED-0640,Sureste,Electrónica,10.44,1286.4,Terrestre,Urgente,8,7,664.04,Domingo,Sí,1
+PED-0641,Centro,Ropa,0.1,5,Aéreo,Media,2,24,44.43,Domingo,No,0
+PED-0642,Norte,Belleza,0.1,155.6,Mensajería local,Media,5,39,176.23,Domingo,Sí,0
+PED-0643,Centro,Belleza,0.81,104.8,Terrestre,Baja,4,26,160.41,Domingo,No,0
+PED-0644,Sureste,Belleza,0.1,157.4,Aéreo,Baja,8,25,240.32,Viernes,No,0
+PED-0645,Norte,Hogar,7.86,315.1,Aéreo,Urgente,4,36,311.63,Lunes,No,0
+PED-0646,Centro,Electrónica,4.36,116.8,Mensajería local,Urgente,6,2,131.25,Miércoles,No,0
+PED-0647,Occidente,Electrónica,9.12,469.7,Aéreo,Media,5,0,462.44,Martes,Sí,0
+PED-0648,Norte,Hogar,3.49,898.3,Aéreo,Alta,4,30,519.18,Domingo,No,0
+PED-0649,Occidente,Ropa,8.91,583.9,Mensajería local,Media,2,12,482.81,Jueves,No,0
+PED-0650,Centro,Hogar,14.45,5,Aéreo,Baja,5,21,182.21,Domingo,Sí,1
+PED-0651,Sureste,Hogar,7.55,1098.7,Aéreo,Alta,9,40,696.15,Miércoles,No,0
+PED-0652,Centro,Deportes,11.28,905.8,Terrestre,Urgente,9,44,599.67,Sábado,No,0
+PED-0653,Norte,Ropa,6.31,5,Terrestre,Alta,4,1,177.63,Martes,No,0
+PED-0654,Centro,Belleza,7.23,197.2,Mensajería local,Media,5,13,411.16,Viernes,Sí,0
+PED-0655,Sureste,Electrónica,0.1,665.2,Mensajería local,Alta,7,41,334.25,Lunes,No,0
+PED-0656,Sureste,Deportes,17.49,286.9,Aéreo,Baja,1,18,221.6,Domingo,No,0
+PED-0657,Norte,Electrónica,0.23,385.3,Mensajería local,Media,1,1,454.68,Lunes,Sí,0
+PED-0658,Centro,Hogar,4.02,394.8,Terrestre,Media,3,35,231.53,Jueves,No,0
+PED-0659,Occidente,Ropa,7.55,519.2,Mensajería local,Alta,3,20,331.19,Sábado,No,0
+PED-0660,Norte,Belleza,11.74,484.7,Mensajería local,Media,6,3,340.77,Domingo,Sí,0
+PED-0661,Sureste,Deportes,2.48,145,Mensajería local,Media,4,15,269.91,Lunes,Sí,0
+PED-0662,Norte,Ropa,0.1,287.4,Terrestre,Alta,8,14,,Miércoles,Sí,0
+PED-0663,Centro,Deportes,15.8,1488.7,Mensajería local,Baja,1,25,767.45,Martes,No,1
+PED-0664,Centro,Ropa,0.1,113.8,Aéreo,Media,3,31,131.15,Jueves,Sí,0
+PED-0665,Centro,Belleza,0.1,254.2,Terrestre,Media,5,31,114.2,Viernes,Sí,1
+PED-0666,Occidente,Ropa,6.02,1001.5,Mensajería local,Media,1,40,548.05,Jueves,No,0
+PED-0667,Centro,Hogar,9.9,490.2,Terrestre,Media,3,17,390.52,Domingo,No,0
+PED-0668,Norte,Deportes,10.21,5,Terrestre,Urgente,1,42,239.81,Martes,Sí,1
+PED-0669,Sureste,Belleza,7.44,648.7,Mensajería local,Media,1,7,509.23,Martes,Sí,0
+PED-0670,Norte,Electrónica,4.15,896.6,Mensajería local,Urgente,7,32,471.52,Viernes,No,0
+PED-0671,Sureste,Deportes,2.68,447.9,Terrestre,Baja,9,40,273.49,Domingo,No,0
+PED-0672,Occidente,Belleza,2.87,407.6,Aéreo,Urgente,1,22,257.81,Miércoles,No,0
+PED-0673,Centro,Ropa,6.47,5,Aéreo,Alta,6,21,207.32,Sábado,No,0
+PED-0674,Norte,Hogar,8.3,5,Aéreo,Media,7,11,196.89,Domingo,Sí,0
+PED-0675,Sureste,Electrónica,3.8,5,Terrestre,Baja,5,40,-39.48,Miércoles,Sí,1
+PED-0676,Sureste,Electrónica,0.1,275.6,Terrestre,Baja,5,45,286.55,Lunes,No,0
+PED-0677,Centro,Ropa,3.38,686.9,Terrestre,Baja,9,9,401.89,Martes,No,0
+PED-0678,Centro,Ropa,11.23,200.9,Mensajería local,Urgente,6,29,190.04,Domingo,Sí,1
+PED-0679,Centro,Hogar,5.32,5,Terrestre,Urgente,1,16,138.45,Miércoles,Sí,1
+PED-0680,Occidente,Belleza,8.46,511.7,Mensajería local,Urgente,2,34,300.99,Domingo,No,0
+PED-0681,Norte,Hogar,11.1,856.7,Terrestre,Alta,5,36,356.23,Lunes,No,0
+PED-0682,Occidente,Ropa,6.53,5,Terrestre,Media,5,3,33.06,Martes,Sí,0
+PED-0683,Occidente,Hogar,7.76,628,Terrestre,Urgente,6,8,387.61,Domingo,Sí,0
+PED-0684,Norte,Ropa,0.1,5,Terrestre,Baja,6,13,46.39,Martes,Sí,0
+PED-0685,Sureste,Hogar,10.22,1304.8,Mensajería local,Media,3,14,788.72,Miércoles,No,0
+PED-0686,Occidente,Electrónica,0.1,837.8,Aéreo,Urgente,3,3,478.31,Lunes,No,0
+PED-0687,Occidente,Ropa,0.1,708.1,Mensajería local,Baja,5,44,438.83,Martes,No,0
+PED-0688,Sureste,Ropa,0.1,474,Terrestre,Baja,10,33,66.9,Martes,No,0
+PED-0689,Norte,Deportes,3.32,554,Terrestre,Urgente,3,3,437.44,Domingo,Sí,1
+PED-0690,Sureste,Ropa,10.82,1394.5,Terrestre,Baja,4,21,772.5,Lunes,Sí,1
+PED-0691,Occidente,Ropa,12.34,313.7,Terrestre,Alta,1,18,322.17,Domingo,No,0
+PED-0692,Occidente,Belleza,2.58,244.7,Mensajería local,Baja,4,40,208.99,Viernes,No,0
+PED-0693,Centro,Hogar,14.31,683.9,Terrestre,Media,2,7,373.47,Domingo,No,0
+PED-0694,Centro,Hogar,14,782.9,Terrestre,Urgente,10,8,413.36,Viernes,Sí,0
+PED-0695,Centro,Belleza,2.78,445.7,Terrestre,Media,3,38,219.51,Miércoles,No,1
+PED-0696,Occidente,Deportes,13.49,1139.6,Terrestre,Baja,3,13,654.12,Sábado,No,1
+PED-0697,Occidente,Hogar,3.51,572,Terrestre,Media,8,24,329.9,Viernes,No,0
+PED-0698,Norte,Belleza,9.24,44.8,Aéreo,Alta,5,41,238.09,Jueves,No,0
+PED-0699,Occidente,Belleza,3.85,757,Terrestre,Alta,9,8,654.83,Domingo,No,0
+PED-0700,Sureste,Hogar,8.31,793.2,Mensajería local,Alta,5,0,629.68,Sábado,No,0
+PED-0701,Norte,Hogar,7.71,784.5,Mensajería local,Media,10,8,513.78,Domingo,Sí,0
+PED-0702,Sureste,Hogar,5.63,842,Aéreo,Media,5,25,422.1,Sábado,Sí,0
+PED-0703,Occidente,Ropa,0.1,1228.3,Aéreo,Baja,6,5,580.04,Domingo,Sí,0
+PED-0704,Centro,Belleza,2.08,5,Terrestre,Alta,1,9,140.25,Viernes,Sí,0
+PED-0705,Occidente,Belleza,0.1,368.9,Mensajería local,Urgente,1,44,394.61,Sábado,Sí,1
+PED-0706,Sureste,Belleza,0.1,1037.1,Terrestre,Alta,1,22,532.47,Lunes,Sí,0
+PED-0707,Norte,electronica,6.19,362.3,Terrestre,Alta,7,30,235.85,Sábado,Sí,1
+PED-0708,Centro,Belleza,2.73,993.7,Terrestre,Baja,6,0,429.93,Sábado,No,0
+PED-0709,Norte,Electrónica,9.14,165.7,Terrestre,Alta,4,38,351.71,Viernes,No,0
+PED-0710,Norte,Ropa,3.98,840,Aéreo,Urgente,6,18,411.52,Lunes,No,0
+PED-0711,Sureste,Deportes,3.83,428.1,Mensajería local,Alta,10,37,187.14,Viernes,No,0
+PED-0712,Centro,Hogar,12.4,770.9,Aéreo,Urgente,5,39,640.29,Domingo,No,0
+PED-0713,Occidente,Deportes,1.7,971.7,Aéreo,Baja,7,13,451.04,Sábado,No,0
+PED-0714,Sureste,Belleza,4.18,452.2,Terrestre,Urgente,3,14,313.37,Domingo,No,0
+PED-0715,Centro,Electrónica,5.37,5,Mensajería local,Alta,3,32,193.67,Sábado,No,0
+PED-0716,Sureste,Belleza,,643.6,Terrestre,Baja,3,3,288.91,Domingo,No,0
+PED-0717,Centro,Deportes,0.1,421.6,Terrestre,Baja,8,33,126.48,Lunes,No,0
+PED-0718,Occidente,Deportes,7.33,685.2,Terrestre,Alta,8,22,331.8,Jueves,Sí,0
+PED-0719,Centro,Ropa,12.17,1171.2,Mensajería local,Media,9,24,735.01,Jueves,No,0
+PED-0720,Occidente,Belleza,0.1,398.2,Terrestre,Media,7,8,203.39,Miércoles,No,0
+PED-0721,Norte,Deportes,12.67,5,Aéreo,Urgente,1,30,193.09,Jueves,No,0
+PED-0722,Occidente,Deportes,11.28,633.5,Mensajería local,Urgente,4,21,473.68,Domingo,Sí,1
+PED-0723,Occidente,Belleza,13.19,284.9,Aéreo,Baja,4,29,303.46,Sábado,No,1
+PED-0724,Norte,Deportes,3.97,447.5,Mensajería local,Alta,1,26,267.66,Viernes,No,0
+PED-0725,Centro,Deportes,6.96,339.3,Aéreo,Baja,1,44,287.26,Viernes,No,0
+PED-0726,Occidente,Ropa,0.1,461.9,Aéreo,Urgente,10,18,272.06,Domingo,No,0
+PED-0727,Sureste,Electrónica,1.57,1081.1,Terrestre,Baja,2,10,582.72,Martes,No,0
+PED-0728,Centro,Ropa,0.1,494.4,Mensajería local,Baja,2,25,264.58,Lunes,No,0
+PED-0729,Occidente,Ropa,6.14,116.9,Aéreo,Urgente,7,12,188.23,Lunes,No,1
+PED-0730,Norte,Electrónica,11.98,177.8,Mensajería local,Baja,8,35,264.97,Martes,Sí,0
+PED-0731,Occidente,Deportes,9.19,1230.6,Aéreo,Alta,5,32,521,Viernes,No,0
+PED-0732,Occidente,Ropa,11.86,5,Mensajería local,Media,3,13,169.95,Domingo,Sí,0
+PED-0733,Centro,Electrónica,1.92,706.9,Terrestre,Alta,5,20,473.29,Sábado,Sí,1
+PED-0734,Sureste,Ropa,3.7,238.3,Mensajería local,Media,8,31,195.93,Jueves,No,0
+PED-0735,Sureste,Hogar,9.22,677.7,Aéreo,Alta,3,36,450.25,Lunes,No,0
+PED-0736,Norte,Hogar,6.95,722.4,Mensajería local,Alta,6,2,385.09,Lunes,No,0
+PED-0737,Sureste,Ropa,6.36,5,Mensajería local,Urgente,1,8,,Lunes,No,0
+PED-0738,Norte,Electrónica,18.17,945.5,Terrestre,Media,1,36,701.55,Domingo,No,0
+PED-0739,Norte,Deportes,10.97,182.1,Aéreo,Media,4,44,253.18,Domingo,Sí,0
+PED-0740,Sureste,Deportes,0.22,933.3,Aéreo,Baja,5,8,,Domingo,No,0
+PED-0741,Centro,Ropa,8.73,830.6,Aéreo,Urgente,2,25,546.48,Domingo,No,0
+PED-0742,Occidente,Electrónica,0.1,803,Aéreo,Media,9,31,509.39,Martes,Sí,0
+PED-0743,Sureste,Ropa,9.6,80.6,Mensajería local,Media,7,37,268.58,Martes,Sí,0
+PED-0744,Centro,Belleza,13.96,370.4,Aéreo,Media,10,24,233.24,Domingo,No,0
+PED-0745,Centro,Belleza,0.67,1026.9,Mensajería local,Alta,1,34,524.31,Viernes,No,0
+PED-0746,Norte,Belleza,7.19,816.4,Terrestre,Media,3,45,625.02,Viernes,No,0
+PED-0747,Centro,Deportes,6.23,110.6,Mensajería local,Baja,8,23,161.5,Lunes,No,0
+PED-0748,Centro,Hogar,1.29,5,Aéreo,Urgente,8,24,52.79,Jueves,No,0
+PED-0749,Centro,Electrónica,13.73,376.6,Mensajería local,Baja,10,34,277.89,Domingo,Sí,0
+PED-0750,Centro,Belleza,3.04,310.5,Terrestre,Baja,2,35,412.48,Lunes,Sí,0
+PED-0751,Occidente,Belleza,0.77,5,Aéreo,Alta,10,13,173.72,Domingo,Sí,0
+PED-0752,Sureste,Deportes,4.33,39.3,Terrestre,Alta,1,32,76.17,Miércoles,No,1
+PED-0753,Centro,Hogar,16.56,459.3,Mensajería local,Media,5,7,513.11,Domingo,No,0
+PED-0754,Centro,Hogar,4.27,5,Terrestre,Urgente,6,36,186.59,Sábado,Sí,0
+PED-0755,Sureste,Belleza,12.86,843.3,Terrestre,Alta,5,4,471.86,Viernes,No,0
+PED-0756,Centro,Hogar,4.29,610.9,Aéreo,Media,2,43,260.39,Viernes,No,0
+PED-0757,Norte,Hogar,7.23,506.1,Aéreo,Baja,8,5,242.14,Domingo,No,1
+PED-0758,Sureste,Belleza,18.24,5,Mensajería local,Media,3,9,108.69,Sábado,Sí,1
+PED-0759,Norte,Belleza,5.34,1038,Mensajería local,Urgente,3,6,506.89,Sábado,No,0
+PED-0760,Sureste,Belleza,0.1,367.2,Terrestre,Baja,1,5,,Domingo,Sí,0
+PED-0761,Occidente,Deportes,9.18,907.9,Mensajería local,Urgente,1,5,500.43,Jueves,No,0
+PED-0762,Norte,Hogar,5.18,173.2,Terrestre,Urgente,4,31,234.24,Viernes,No,0
+PED-0763,Occidente,Belleza,0.1,418.1,Terrestre,Urgente,5,30,283.53,Miércoles,No,0
+PED-0764,Centro,Deportes,4.57,923.6,Aéreo,Media,4,20,416.7,Viernes,No,0
+PED-0765,Norte,Ropa,3.74,48.4,Terrestre,Baja,1,1,-80.55,Viernes,No,0
+PED-0766,Norte,Hogar,10.86,655.9,Aéreo,Alta,9,17,342.78,Domingo,Sí,1
+PED-0767,Centro,Deportes,9.69,232.7,Aéreo,Alta,3,31,334.7,Lunes,Sí,0
+PED-0768,Centro,Hogar,2.62,636.7,Terrestre,Baja,1,13,307.62,Sábado,No,0
+PED-0769,Sureste,Electrónica,4.67,450.9,Terrestre,Alta,9,9,286.91,Sábado,Sí,1
+PED-0770,Sureste,Ropa,19.25,1948.7,Mensajería local,Baja,8,8,1089.32,Miércoles,No,0
+PED-0771,Sureste,Ropa,2.17,415.3,Mensajería local,Alta,7,40,292.37,Viernes,No,0
+PED-0772,Norte,Electrónica,5.37,5,Aéreo,Baja,9,26,176.03,Miércoles,No,0
+PED-0773,Centro,Ropa,0.1,565.7,Aéreo,Urgente,3,23,365.43,Lunes,No,0
+PED-0774,Sureste,Electrónica,4.52,873.9,Mensajería local,Urgente,7,35,544.1,Domingo,No,0
+PED-0775,Centro,Deportes,7.66,1773.7,Terrestre,Baja,1,15,951.3,Viernes,No,1
+PED-0776,Centro,Ropa,0.74,5,Mensajería local,Media,4,34,123.52,Martes,No,0
+PED-0777,Norte,Deportes,6.06,377.2,Mensajería local,Media,7,27,401.01,Lunes,No,0
+PED-0778,Centro,Ropa,0.1,686.2,Terrestre,Urgente,8,45,377.66,Jueves,No,0
+PED-0779,Centro,Ropa,10.21,10.7,Mensajería local,Alta,8,33,156.75,Domingo,Sí,1
+PED-0780,Sureste,Belleza,6.63,674.6,Terrestre,Alta,10,16,417.21,Domingo,No,1
+PED-0781,Occidente,Ropa,0.1,1368.3,Mensajería local,Urgente,4,0,646.41,Lunes,No,0
+PED-0782,Occidente,Deportes,7.84,794,Mensajería local,Alta,2,1,508.63,Viernes,No,0
+PED-0783,Occidente,Deportes,6.19,825.5,Mensajería local,Urgente,9,3,358.83,Sábado,No,0
+PED-0784,Sureste,Deportes,3.7,1012,Mensajería local,Urgente,1,4,732.21,Lunes,No,0
+PED-0785,Sureste,Electrónica,12.59,5,Terrestre,Media,3,27,149.67,Martes,Sí,0
+PED-0786,Sureste,Deportes,15.85,5,Aéreo,Urgente,6,0,170.25,Sábado,Sí,0
+PED-0787,Norte,Hogar,0.1,1413.7,Mensajería local,Baja,10,3,734.09,Domingo,No,0
+PED-0788,Occidente,Deportes,6.93,426.3,Terrestre,Urgente,4,21,299.21,Miércoles,No,1
+PED-0789,Sureste,Hogar,21.32,192.8,Terrestre,Urgente,4,37,132.06,Martes,No,0
+PED-0790,Norte,Belleza,0.1,732.4,Aéreo,Media,9,4,361.74,Domingo,No,0
+PED-0791,Centro,Belleza,4.74,148.5,Aéreo,Media,10,2,181.18,Miércoles,Sí,0
+PED-0792,Centro,Belleza,0.1,316,Mensajería local,Media,7,2,269.7,Martes,Sí,0
+PED-0793,Norte,Deportes,8.49,43,Aéreo,Urgente,9,6,-92.35,Jueves,No,0
+PED-0794,Occidente,Deportes,,1071.9,Terrestre,Alta,10,19,552.41,Viernes,Sí,0
+PED-0795,Centro,Electrónica,2.31,791.2,Mensajería local,Urgente,10,11,352.07,Sábado,Sí,0
+PED-0796,Occidente,Hogar,9.15,637.1,Aéreo,Alta,9,9,379.66,Jueves,No,0
+PED-0797,Centro,Hogar,5.93,653.7,Aéreo,Baja,4,30,440.63,Miércoles,Sí,0
+PED-0798,Sureste,Ropa,1.84,1253.5,Terrestre,Urgente,3,8,632.3,Miércoles,Sí,0
+PED-0799,Occidente,Belleza,7.53,452.9,Aéreo,Media,4,4,323.35,Sábado,No,0
+PED-0800,Centro,Belleza,4.56,1161.1,Terrestre,Urgente,4,24,504.16,Viernes,No,1
+PED-0801,Occidente,Hogar,0.1,93.8,Terrestre,Baja,9,20,156.32,Jueves,No,0
+PED-0802,Sureste,Deportes,2.59,602.1,Mensajería local,Baja,8,33,368.34,Sábado,Sí,0
+PED-0803,Occidente,Deportes,9.9,1356.6,Terrestre,Media,5,25,797.99,Domingo,No,0
+PED-0804,Centro,Electrónica,0.1,1045,Aéreo,Alta,6,29,364.02,Lunes,Sí,1
+PED-0805,Sureste,Electrónica,1.61,556.8,Terrestre,Urgente,1,15,301.63,Lunes,No,0
+PED-0806,Norte,Electrónica,13.78,578.1,Terrestre,Media,4,39,442.16,Lunes,Sí,0
+PED-0807,Centro,Belleza,12.24,1036.6,Aéreo,Baja,6,18,708.73,Sábado,Sí,0
+PED-0808,Occidente,Electrónica,10.42,5,Mensajería local,Urgente,3,34,143.57,Domingo,Sí,1
+PED-0809,Sureste,Deportes,17.85,522.7,Mensajería local,Media,2,22,385.24,Sábado,No,0
+PED-0810,Sureste,Electrónica,2.73,5,Terrestre,Urgente,6,39,178.03,Lunes,No,0
+PED-0811,Norte,Deportes,0.1,1362.4,Aéreo,Media,4,38,846.39,Miércoles,No,0
+PED-0812,Centro,Hogar,0.25,727.6,Mensajería local,Urgente,4,27,308.23,Domingo,No,0
+PED-0813,Occidente,electronica,8.23,510.9,Terrestre,Urgente,1,9,227.29,Viernes,No,0
+PED-0814,Sureste,Deportes,7.85,5,Aéreo,Baja,2,40,204.03,Miércoles,Sí,0
+PED-0815,Occidente,Electrónica,0.1,831.6,Mensajería local,Alta,10,16,323.27,Sábado,No,1
+PED-0816,Occidente,Electrónica,0.1,944,Mensajería local,Urgente,2,43,554.43,Domingo,No,0
+PED-0817,Norte,electronica,0.1,477.1,Aéreo,Media,7,21,330.38,Jueves,No,0
+PED-0818,Norte,Electrónica,5.86,5,Mensajería local,Baja,7,22,237.82,Sábado,No,0
+PED-0819,Norte,Ropa,1.97,1027.8,Aéreo,Baja,3,13,510.63,Lunes,No,0
+PED-0820,Occidente,Hogar,14.29,889,Mensajería local,Urgente,8,3,491.78,Domingo,No,0
+PED-0821,Sureste,Belleza,2.04,1055.7,Mensajería local,Alta,1,22,470.93,Miércoles,No,1
+PED-0822,Norte,Belleza,6.66,681.4,Mensajería local,Alta,6,8,334.86,Martes,Sí,0
+PED-0823,Centro,Belleza,11.21,472.1,Aéreo,Baja,7,36,539.65,Domingo,No,0
+PED-0824,Centro,Electrónica,12.41,680.8,Terrestre,Alta,10,42,332.3,Domingo,No,0
+PED-0825,Norte,Ropa,0.1,455.3,Terrestre,Baja,4,4,364.82,Sábado,No,1
+PED-0826,Sureste,Belleza,0.1,914.7,Mensajería local,Alta,8,36,534.83,Viernes,No,0
+PED-0827,Norte,Ropa,4.7,5,Aéreo,Baja,6,15,79.59,Sábado,No,0
+PED-0828,Norte,Ropa,0.38,559.6,Mensajería local,Urgente,6,17,310.6,Martes,No,0
+PED-0829,Centro,Ropa,14.88,1662,Mensajería local,Baja,4,3,877.78,Martes,No,0
+PED-0830,Occidente,Deportes,8.19,691.3,Mensajería local,Baja,3,19,432.68,Domingo,No,0
+PED-0831,Occidente,Deportes,0.1,504.8,Terrestre,Baja,8,26,296.83,Martes,Sí,0
+PED-0832,Norte,Belleza,14.27,343.7,Aéreo,Alta,2,11,316.23,Viernes,No,0
+PED-0833,Norte,Ropa,0.1,941.5,Mensajería local,Alta,3,27,396.78,Sábado,No,0
+PED-0834,Centro,Belleza,3.47,1380.4,Terrestre,Alta,6,26,716.48,Viernes,No,0
+PED-0835,Sureste,Electrónica,0.1,917.4,Mensajería local,Alta,9,14,449.38,Miércoles,No,0
+PED-0836,Norte,Hogar,,521.5,Aéreo,Baja,5,0,369.28,Miércoles,Sí,0
+PED-0837,Norte,Ropa,1.67,715.5,Aéreo,Urgente,3,1,418.6,Sábado,No,0
+PED-0838,Norte,Electrónica,0.94,274,Mensajería local,Media,10,36,222.18,Sábado,No,0
+PED-0839,Norte,Deportes,6.07,677.1,Mensajería local,Baja,8,16,455.72,Jueves,No,0
+PED-0840,Occidente,Ropa,0.1,912.3,Aéreo,Baja,10,45,542.55,Miércoles,No,0
+PED-0841,Centro,Belleza,7.65,300.3,Aéreo,Media,6,17,287.03,Viernes,No,0
+PED-0842,Centro,Deportes,6.19,28.3,Mensajería local,Media,8,24,212.53,Sábado,No,1
+PED-0843,Centro,Deportes,7.3,5,Terrestre,Alta,2,38,116.42,Miércoles,No,0
+PED-0844,Sureste,Belleza,0.1,5,Aéreo,Alta,8,12,26.63,Lunes,No,0
+PED-0845,Occidente,Belleza,0.1,5,Terrestre,Baja,10,7,82.71,Miércoles,No,0
+PED-0846,Occidente,Deportes,10.24,502.9,Aéreo,Baja,9,4,237.65,Domingo,Sí,0
+PED-0847,Sureste,Ropa,4.76,1182.2,Terrestre,Baja,8,11,588.36,Domingo,No,0
+PED-0848,Occidente,Deportes,0.1,330.3,Terrestre,Baja,9,1,289.36,Viernes,No,0
+PED-0849,Norte,Deportes,3.2,5,Aéreo,Baja,2,44,95.52,Jueves,No,0
+PED-0850,Centro,Deportes,10.36,972.3,Mensajería local,Alta,9,26,572.23,Lunes,No,0
+PED-0851,Occidente,Belleza,4.85,326.4,Aéreo,Baja,1,45,357.75,Martes,Sí,0
+PED-0852,Sureste,Deportes,7.25,352.9,Terrestre,Alta,7,34,217.63,Lunes,No,0
+PED-0853,Sureste,Belleza,0.1,127.4,Terrestre,Urgente,8,21,96.07,Sábado,No,0
+PED-0854,Centro,Ropa,8.42,615.8,Aéreo,Baja,7,37,333.04,Viernes,Sí,1
+PED-0855,Norte,Ropa,1.04,1283.6,Aéreo,Alta,8,19,567.68,Lunes,No,0
+PED-0856,Centro,Ropa,0.1,461.4,Terrestre,Urgente,10,18,211.15,Lunes,No,0
+PED-0857,Norte,Belleza,8.26,1800.3,Terrestre,Baja,8,3,865.95,Jueves,No,0
+PED-0858,Norte,Hogar,7.37,1035.9,Terrestre,Baja,10,24,531.09,Viernes,No,1
+PED-0859,Sureste,Ropa,15.18,383.8,Mensajería local,Baja,8,24,341.04,Lunes,Sí,0
+PED-0860,Norte,Ropa,3.85,5,Terrestre,Alta,10,43,20.57,Lunes,No,0
+PED-0861,Sureste,Deportes,16.86,646.1,Terrestre,Media,7,8,439.55,Viernes,No,0
+PED-0862,Sureste,Hogar,12.18,679,Terrestre,Baja,7,23,564.81,Domingo,Sí,0
+PED-0863,Sureste,Belleza,5.94,934.6,Terrestre,Media,2,8,550.48,Miércoles,No,0
+PED-0864,Occidente,Ropa,10.94,257.5,Aéreo,Baja,1,32,287.72,Martes,Sí,0
+PED-0865,Centro,Hogar,5.63,743,Mensajería local,Baja,10,34,417.71,Martes,No,0
+PED-0866,Norte,Belleza,0.1,291.2,Aéreo,Media,3,30,218.21,Lunes,No,0
+PED-0867,Occidente,Ropa,19.02,60.8,Aéreo,Baja,4,39,150.35,Lunes,No,0
+PED-0868,Sureste,Hogar,0.1,1045.3,Aéreo,Baja,1,38,,Domingo,No,0
+PED-0869,Norte,Belleza,0.1,693.2,Mensajería local,Baja,8,38,298.73,Viernes,No,0
+PED-0870,Sureste,Ropa,0.1,1005.1,Aéreo,Media,3,22,325.75,Viernes,No,0
+PED-0871,Norte,Electrónica,17.2,486.3,Aéreo,Baja,1,1,415.14,Martes,No,0
+PED-0872,Centro,Deportes,11.04,285.8,Mensajería local,Media,1,40,293.36,Lunes,No,0
+PED-0873,Occidente,Deportes,7.65,457,Terrestre,Baja,8,14,322.41,Domingo,No,0
+PED-0874,Occidente,Hogar,1.83,367.5,Mensajería local,Alta,5,11,215.86,Jueves,Sí,0
+PED-0875,Occidente,Hogar,3.88,882.4,Mensajería local,Baja,5,4,516.32,Sábado,No,0
+PED-0876,Norte,Hogar,10.31,684.5,Aéreo,Urgente,5,17,398.67,Jueves,No,0
+PED-0877,Occidente,Hogar,14.33,664.3,Terrestre,Baja,9,17,361.67,Sábado,Sí,0
+PED-0878,Norte,Deportes,0.1,66.6,Terrestre,Baja,3,18,218.22,Martes,Sí,0
+PED-0879,Occidente,Deportes,16.08,132.9,Mensajería local,Baja,5,34,283.6,Miércoles,No,0
+PED-0880,Norte,Hogar,5.17,274.1,Mensajería local,Baja,5,27,301.58,Sábado,No,0
+PED-0881,Norte,Belleza,9.68,543.4,Mensajería local,Media,2,23,276.85,Domingo,Sí,0
+PED-0882,Occidente,Belleza,16.44,903.1,Mensajería local,Baja,2,3,678.8,Miércoles,No,1
+PED-0883,Norte,Ropa,14.4,468.8,Aéreo,Urgente,1,7,354.68,Jueves,No,0
+PED-0884,Sureste,Belleza,6.78,267.3,Mensajería local,Media,8,6,317.26,Sábado,No,0
+PED-0885,Centro,Electrónica,9.17,956.2,Aéreo,Media,6,4,620.93,Jueves,Sí,0
+PED-0886,Occidente,Ropa,0.1,5,Aéreo,Alta,9,29,161.9,Viernes,Sí,0
+PED-0887,Norte,Deportes,4.48,966.6,Mensajería local,Baja,9,18,375.01,Viernes,No,0
+PED-0888,Centro,Electrónica,3,954.1,Terrestre,Baja,4,42,450.95,Domingo,No,1
+PED-0889,Centro,Deportes,0.1,175.3,Aéreo,Baja,7,24,169.73,Sábado,No,0
+PED-0890,Norte,Belleza,18.21,522.5,Aéreo,Media,7,6,371.76,Miércoles,Sí,0
+PED-0891,Centro,Belleza,1.68,5,Aéreo,Media,5,36,38.87,Jueves,No,0
+PED-0892,Centro,Deportes,0.64,170,Aéreo,Baja,7,37,-22.17,Sábado,No,0
+PED-0893,Occidente,Ropa,0.1,5,Mensajería local,Urgente,6,40,-14.14,Viernes,No,0
+PED-0894,Norte,Hogar,4.62,329.4,Mensajería local,Baja,7,3,492.26,Jueves,Sí,0
+PED-0895,Sureste,Electrónica,11.14,210.8,Mensajería local,Media,10,21,232.23,Viernes,No,0
+PED-0896,Norte,Belleza,0.1,185.1,Mensajería local,Baja,9,37,164.36,Martes,Sí,1
+PED-0897,Norte,Ropa,10.41,5,Mensajería local,Urgente,5,6,35.19,Viernes,Sí,0
+PED-0898,Centro,Belleza,,793.3,Aéreo,Alta,2,1,426.28,Miércoles,No,0
+PED-0899,Occidente,Ropa,7.08,453.1,Mensajería local,Media,10,33,375.86,Jueves,Sí,0
+PED-0900,Occidente,Electrónica,4.12,615.9,Terrestre,Alta,3,37,341.99,Jueves,Sí,0
+PED-0901,Sureste,Ropa,17.86,335.4,Terrestre,Alta,2,3,304.43,Lunes,No,1
+PED-0902,Centro,Deportes,14.77,616.3,Aéreo,Alta,3,23,545.66,Lunes,Sí,0
+PED-0903,Occidente,Electrónica,9.61,1385.8,Aéreo,Baja,8,39,655.26,Domingo,No,0
+PED-0904,Norte,Hogar,3.46,965.9,Mensajería local,Urgente,7,35,537.56,Sábado,Sí,0
+PED-0905,Occidente,Belleza,4.96,426.2,Mensajería local,Media,2,28,367.23,Sábado,Sí,0
+PED-0906,Occidente,Belleza,0.1,312.6,Terrestre,Urgente,10,31,317.17,Martes,No,0
+PED-0907,Occidente,Ropa,8,705.3,Aéreo,Alta,5,27,438.36,Sábado,Sí,0
+PED-0908,Norte,Electrónica,0.1,518.1,Aéreo,Baja,4,35,292.97,Viernes,Sí,0
+PED-0909,Sureste,Deportes,6.17,328.4,Mensajería local,Media,2,33,244.45,Martes,No,0
+PED-0910,Sureste,Electrónica,4.8,871,Terrestre,Baja,8,15,475.15,Lunes,No,1
+PED-0911,Norte,Ropa,5.72,830.2,Aéreo,Urgente,4,45,,Martes,No,0
+PED-0912,Norte,Belleza,12.01,459.7,Mensajería local,Alta,9,11,355.41,Sábado,No,0
+PED-0913,Sureste,Deportes,3.68,209.8,Aéreo,Urgente,5,43,177.58,Sábado,No,0
+PED-0914,Sureste,Belleza,16.94,742.5,Terrestre,Media,9,35,699.6,Miércoles,No,1
+PED-0915,Centro,Deportes,0.1,471.9,Aéreo,Baja,9,3,261.16,Sábado,Sí,1
+PED-0916,Sureste,Deportes,7.07,5,Mensajería local,Baja,3,9,260.02,Miércoles,No,0
+PED-0917,Occidente,Hogar,14.9,556.8,Terrestre,Urgente,9,22,452.29,Viernes,Sí,0
+PED-0918,Occidente,Ropa,14.71,403.3,Aéreo,Baja,5,43,430.8,Viernes,No,0
+PED-0919,Centro,Electrónica,,1157.2,Mensajería local,Media,5,39,642.07,Martes,No,0
+PED-0920,Sureste,Belleza,11.31,754.4,Terrestre,Baja,7,19,567.68,Viernes,Sí,1
+PED-0921,Occidente,Electrónica,0.1,87.3,Terrestre,Urgente,2,37,30.26,Miércoles,Sí,1
+PED-0922,Sureste,Hogar,8.58,627.5,Aéreo,Media,8,18,457.4,Sábado,Sí,0
+PED-0923,Centro,Deportes,10.65,368.3,Aéreo,Media,3,0,406.29,Viernes,No,0
+PED-0924,Occidente,Ropa,11.57,95.1,Terrestre,Alta,10,45,191.78,Jueves,Sí,0
+PED-0925,Centro,Deportes,11.45,678.9,Aéreo,Urgente,6,37,563.06,Domingo,No,0
+PED-0926,Sureste,Hogar,9.14,396.9,Terrestre,Baja,8,22,303.38,Domingo,No,0
+PED-0927,Centro,Electrónica,2.35,5,Terrestre,Urgente,5,4,170.55,Miércoles,No,0
+PED-0928,Centro,Deportes,9.14,5,Terrestre,Media,6,26,233.38,Domingo,Sí,0
+PED-0929,Centro,Deportes,0.1,785.7,Aéreo,Alta,7,29,431.38,Sábado,Sí,0
+PED-0930,Centro,Hogar,1.98,320.6,Aéreo,Alta,2,26,86.86,Viernes,No,0
+PED-0931,Occidente,Deportes,9.81,1153.4,Mensajería local,Alta,10,16,665.02,Lunes,Sí,1
+PED-0932,Occidente,Deportes,4.11,522.9,Mensajería local,Media,9,44,409.59,Miércoles,No,0
+PED-0933,Norte,Belleza,4.66,961.5,Aéreo,Alta,5,43,,Miércoles,No,0
+PED-0934,Sureste,Hogar,0.1,734.5,Terrestre,Baja,6,12,306.29,Viernes,No,0
+PED-0935,Occidente,Deportes,9.77,180.1,Terrestre,Baja,1,1,146.07,Miércoles,Sí,0
+PED-0936,Centro,Hogar,0.1,1110.6,Mensajería local,Alta,8,32,414.62,Jueves,No,1
+PED-0937,Sureste,Belleza,1.25,426.6,Mensajería local,Alta,3,34,276.9,Sábado,No,0
+PED-0938,Centro,Deportes,0.1,117.1,Mensajería local,Media,7,36,,Jueves,No,0
+PED-0939,Sureste,Deportes,1.69,211.8,Terrestre,Media,6,13,192.26,Viernes,No,0
+PED-0940,Occidente,Belleza,8.63,102.3,Mensajería local,Media,8,23,115.68,Lunes,Sí,0
+PED-0941,Norte,Belleza,19.07,5,Mensajería local,Urgente,10,44,304.46,Lunes,No,0
+PED-0942,Centro,Belleza,7.47,185.4,Aéreo,Alta,7,17,257.25,Domingo,Sí,1
+PED-0943,Sureste,Deportes,13.71,5,Terrestre,Media,5,33,248.51,Martes,Sí,0
+PED-0944,Norte,Electrónica,16.66,949.6,Terrestre,Urgente,2,6,589.43,Sábado,No,1
+PED-0945,Occidente,Hogar,7.89,530.4,Terrestre,Baja,5,14,327.62,Miércoles,No,0
+PED-0946,Centro,Deportes,0.1,1074.2,Mensajería local,Media,9,30,509.06,Domingo,No,1
+PED-0947,Occidente,Ropa,6.19,331.6,Mensajería local,Media,5,14,237.08,Lunes,No,0
+PED-0948,Occidente,Belleza,3.51,610.4,Mensajería local,Alta,5,1,281.08,Sábado,No,0
+PED-0949,Norte,Hogar,6.62,883.9,Aéreo,Urgente,4,42,465.65,Martes,No,0
+PED-0950,Norte,Belleza,3.73,5,Mensajería local,Media,8,13,113.36,Domingo,Sí,0
+PED-0951,Sureste,Hogar,2.4,292.8,Terrestre,Urgente,6,4,207.34,Miércoles,No,0
+PED-0952,Sureste,Electrónica,16.78,304.9,Mensajería local,Alta,3,5,340.16,Jueves,Sí,0
+PED-0953,Norte,Deportes,11.37,301.8,Mensajería local,Urgente,3,22,200.37,Viernes,No,0
+PED-0954,Centro,Deportes,15.9,438.8,Terrestre,Baja,2,18,430.97,Domingo,No,0
+PED-0955,Norte,Electrónica,0.1,296.9,Mensajería local,Media,7,12,297.58,Viernes,Sí,1
+PED-0956,Sureste,Electrónica,4.33,250.9,Terrestre,Urgente,8,29,189.22,Domingo,No,1
+PED-0957,Occidente,Hogar,8.65,19.5,Aéreo,Media,1,39,66.95,Jueves,No,0
+PED-0958,Norte,Electrónica,3.36,756.7,Mensajería local,Alta,7,16,372.66,Martes,No,0
+PED-0959,Occidente,Ropa,3.85,40.4,Aéreo,Baja,4,43,347.36,Sábado,Sí,0
+PED-0960,Occidente,Ropa,14.66,916.1,Mensajería local,Baja,8,8,488.85,Lunes,No,1
+PED-0961,Occidente,Electrónica,4.71,760.8,Terrestre,Baja,5,20,370.4,Miércoles,No,0
+PED-0962,Occidente,Deportes,18.73,483.1,Mensajería local,Baja,9,17,381.48,Martes,No,0
+PED-0963,Sureste,Ropa,8.83,547.6,Aéreo,Media,10,18,419.53,Jueves,No,0
+PED-0964,Sureste,Electrónica,6.62,561.8,Mensajería local,Urgente,9,27,440.19,Sábado,No,0
+PED-0965,Norte,Electrónica,5.45,849.4,Terrestre,Baja,3,39,408.11,Viernes,Sí,1
+PED-0966,Norte,Deportes,4.96,882.2,Terrestre,Urgente,3,18,589,Viernes,Sí,1
+PED-0967,Sureste,Electrónica,0.1,5,Mensajería local,Baja,5,45,78.22,Viernes,No,0
+PED-0968,Norte,Ropa,0.1,773.7,Mensajería local,Media,5,45,365.39,Domingo,Sí,0
+PED-0969,Occidente,Hogar,0.1,340.3,Terrestre,Alta,9,19,264.1,Viernes,No,0
+PED-0970,Sureste,Ropa,0.1,712.9,Aéreo,Media,2,35,374.21,Martes,No,0
+PED-0971,Sureste,Belleza,5.24,428.6,Aéreo,Media,10,20,305.73,Lunes,No,0
+PED-0972,Occidente,Deportes,0.1,580.3,Terrestre,Baja,1,43,331.59,Miércoles,No,0
+PED-0973,Centro,Belleza,4.49,961.7,Aéreo,Baja,3,4,572.49,Domingo,No,0
+PED-0974,Occidente,Electrónica,2.09,1158.9,Mensajería local,Alta,1,12,508.96,Lunes,Sí,1
+PED-0975,Centro,Electrónica,1.53,1421.2,Aéreo,Urgente,10,44,609.09,Martes,No,0
+PED-0976,Norte,Ropa,11.65,872.9,Terrestre,Alta,1,29,761.99,Martes,No,0
+PED-0977,Centro,Deportes,5.41,5,Mensajería local,Baja,9,40,90.92,Lunes,Sí,0
+PED-0978,Sureste,Electrónica,6.36,904.5,Mensajería local,Alta,1,0,537.93,Domingo,Sí,0
+PED-0979,Centro,Electrónica,3.42,997.1,Mensajería local,Baja,1,31,545.11,Sábado,No,0
+PED-0980,Occidente,Deportes,7.88,849,Terrestre,Urgente,2,3,529.7,Lunes,No,0
+PED-0981,Sureste,Belleza,14.54,5,Mensajería local,Media,3,45,191.4,Sábado,No,0
+PED-0982,Occidente,Ropa,4.28,791.8,Aéreo,Alta,5,20,529.97,Viernes,Sí,0
+PED-0983,Centro,Electrónica,5.41,173.3,Mensajería local,Alta,1,32,274.18,Jueves,No,0
+PED-0984,Norte,Ropa,16.1,290.8,Aéreo,Urgente,2,18,325.35,Martes,Sí,0
+PED-0985,Occidente,Ropa,11.43,5,Terrestre,Alta,6,18,42.3,Sábado,No,0
+PED-0986,Norte,Deportes,13.04,887.6,Terrestre,Media,3,21,542.5,Martes,No,0
+PED-0987,Occidente,ROPA,4.35,283.3,Aéreo,Urgente,10,43,212.97,Viernes,Sí,0
+PED-0988,Occidente,Ropa,11,651.4,Mensajería local,Baja,3,9,460.18,Martes,No,0
+PED-0989,Centro,Ropa,0.1,1307.3,Aéreo,Baja,2,45,632.09,Domingo,No,0
+PED-0990,Sureste,Deportes,8.56,928.4,Mensajería local,Media,6,15,560.04,Sábado,Sí,0
+PED-0991,Norte,Hogar,5.17,1532.3,Mensajería local,Alta,2,24,676.77,Lunes,No,0
+PED-0992,Sureste,Ropa,5.93,1088,Terrestre,Alta,2,39,605.59,Martes,No,0
+PED-0993,Occidente,Belleza,3.89,152,Aéreo,Baja,10,39,186.87,Jueves,No,0
+PED-0994,Sureste,Belleza,0.1,5,Mensajería local,Alta,9,44,95.67,Jueves,No,0
+PED-0530,Centro,Electrónica,7.2,912.8,Aéreo,Baja,4,16,475.4,Miércoles,No,0
+PED-0254,Sureste,Hogar,7.46,789.8,Mensajería local,Media,1,21,412.26,Martes,No,0
+PED-0635,Norte,Deportes,9.16,533.9,Aéreo,Alta,8,41,167.57,Martes,No,1
+PED-0494,Norte,Ropa,7.97,759,Aéreo,Media,6,3,411.05,Sábado,No,0
+PED-0342,Centro,Hogar,15.55,767.7,Aéreo,Urgente,4,5,481.75,Viernes,No,0
+PED-0060,Norte,Hogar,0.18,492.8,Aéreo,Baja,10,21,314.97,Domingo,Sí,0
